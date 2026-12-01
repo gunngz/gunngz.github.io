@@ -10,7 +10,7 @@ export default function TemplateCard({ title, config, blurControl, blurred, quer
       <div className="question-side template-heading-row">
         <h3>{title}</h3>
         <div className="template-example-buttons" role="group" aria-label={config.groupLabel}>
-          {config.choices.map(item => <button key={item.id} type="button" className="nav-button" aria-pressed={selected === item.id} onClick={() => setSelected(selected === item.id ? null : item.id)}>{item.label}</button>)}
+          {config.choices.map(item => <button key={item.id} type="button" className="nav-button" aria-pressed={selected === item.id} onClick={() => setSelected(selected === item.id && config.allowEmptySelection !== false ? null : item.id)}>{item.label}</button>)}
         </div>
       </div>
       <div className="answer-side">

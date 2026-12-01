@@ -16,14 +16,10 @@ Calculate the standardized \(\mathrm{NaOH}\) concentration in \(\mathrm{mol\,L^{
 
 1. Use the ==1 : 1 mole ratio== of KHP to \(\mathrm{NaOH}\), arranging the conversion factors so the final units are ==moles per liter==.
 
-\[\begin{aligned}
-c(\mathrm{NaOH})
-&=\frac{0.6382\ \mathrm{g\ KHP}}{25.00\ \mathrm{mL}}
-\times\frac{1\ \mathrm{mol\ KHP}}{204.22\ \mathrm{g\ KHP}}\\
-&\quad\times\frac{1\ \mathrm{mol\ NaOH}}{1\ \mathrm{mol\ KHP}}
-\times\frac{1000\ \mathrm{mL}}{1\ \mathrm{L}}\\
-&=0.1250\ \mathrm{mol\,L^{-1}}
-\end{aligned}\]
+\[c(\mathrm{NaOH})
+=\frac{0.6382\ \mathrm{g\ KHP}}{25.00\ \mathrm{mL}}
+\times\frac{1\ \mathrm{mol\ KHP}}{204.22\ \mathrm{g\ KHP}} \times\frac{1\ \mathrm{mol\ NaOH}}{1\ \mathrm{mol\ KHP}}
+\times\frac{1000\ \mathrm{mL}}{1\ \mathrm{L}} =0.1250\ \mathrm{mol\,L^{-1}}\]
 
 ### FRQ 3(b): molar mass of the acid · 3 points
 **Given**
@@ -37,10 +33,7 @@ Calculate the molar mass of the acid. Show the mole relationships and include un
 
 1. Convert the titrant volume from ==mL to L==, then use its concentration to obtain ==moles of NaOH==.
 
-   \[\begin{aligned}
-   n(\mathrm{NaOH})&=40.00\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\times\frac{0.1250\ \mathrm{mol\ NaOH}}{1\ \mathrm{L}}\\
-   &=0.005000\ \mathrm{mol\ NaOH}
-   \end{aligned}\]
+   \[n(\mathrm{NaOH})=40.00\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\times\frac{0.1250\ \mathrm{mol\ NaOH}}{1\ \mathrm{L}} =0.005000\ \mathrm{mol\ NaOH}\]
 
 2. Use the ==2 : 1 mole ratio==, with moles of NaOH in the denominator of the conversion factor.
 
@@ -90,15 +83,9 @@ Determine the empirical formula. Show how you obtain the amount of each element,
 
 1. Convert the collected product masses to moles of their elements. Count ==2 hydrogen atoms per water molecule==.
 
-   \[\begin{aligned}
-   n(\mathrm{C})&=1.320\ \mathrm{g\ CO_2}\times\frac{1\ \mathrm{mol\ CO_2}}{44.01\ \mathrm{g\ CO_2}}\times\frac{1\ \mathrm{mol\ C}}{1\ \mathrm{mol\ CO_2}}\\
-   &\approx0.02999\ \mathrm{mol\ C}
-   \end{aligned}\]
+   \[n(\mathrm{C})=1.320\ \mathrm{g\ CO_2}\times\frac{1\ \mathrm{mol\ CO_2}}{44.01\ \mathrm{g\ CO_2}}\times\frac{1\ \mathrm{mol\ C}}{1\ \mathrm{mol\ CO_2}} \approx0.02999\ \mathrm{mol\ C}\]
 
-   \[\begin{aligned}
-   n(\mathrm{H})&=0.5405\ \mathrm{g\ H_2O}\times\frac{1\ \mathrm{mol\ H_2O}}{18.02\ \mathrm{g\ H_2O}}\times\frac{2\ \mathrm{mol\ H}}{1\ \mathrm{mol\ H_2O}}\\
-   &\approx0.05999\ \mathrm{mol\ H}
-   \end{aligned}\]
+   \[n(\mathrm{H})=0.5405\ \mathrm{g\ H_2O}\times\frac{1\ \mathrm{mol\ H_2O}}{18.02\ \mathrm{g\ H_2O}}\times\frac{2\ \mathrm{mol\ H}}{1\ \mathrm{mol\ H_2O}} \approx0.05999\ \mathrm{mol\ H}\]
 
 2. Convert the carbon and hydrogen amounts to masses. Subtract them from the original sample mass, then convert the remaining oxygen mass to moles. Use unrounded intermediate values.
 

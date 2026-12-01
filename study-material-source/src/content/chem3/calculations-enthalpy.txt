@@ -19,7 +19,7 @@ The starting level is \(80\,\mathrm{kJ}\), the peak is \(240\,\mathrm{kJ}\), and
 The reaction \(2\mathrm{Fe(s)}+3\mathrm{Cl_2(g)}\rightarrow2\mathrm{FeCl_3(s)}\) has \(\Delta H=-800.\,\mathrm{kJ}\) as written. Find the heat change when \(18\,\mathrm g\) of \(\mathrm{Cl_2}\) reacts with excess iron.
 
 <!-- answer -->
-\[\begin{aligned}q&=(18\,\mathrm{g\ Cl_2})\left(\frac{1\,\mathrm{mol\ Cl_2}}{70.90\,\mathrm{g\ Cl_2}}\right)\\&\quad\times\left(\frac{-800.\,\mathrm{kJ}}{3\,\mathrm{mol\ Cl_2}}\right)\\&=-68\,\mathrm{kJ}\end{aligned}\]
+\[q=(18\,\mathrm{g\ Cl_2})\times\left(\frac{1\,\mathrm{mol\ Cl_2}}{70.90\,\mathrm{g\ Cl_2}}\right) \times\left(\frac{-800.\,\mathrm{kJ}}{3\,\mathrm{mol\ Cl_2}}\right) =-68\,\mathrm{kJ}\]
 
 - The coefficient of chlorine is \(3\), so \(-800.\,\mathrm{kJ}\) corresponds to \(3\,\mathrm{mol\ Cl_2}\).
 - If heat is given and mass is unknown, invert the heat-to-mole factor and finish with the molar mass.

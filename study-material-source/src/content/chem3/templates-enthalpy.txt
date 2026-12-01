@@ -5,14 +5,10 @@ category: Enthalpy & Interactions
 ---
 
 ### Explain the sign of a reaction’s enthalpy
-- The products are at a **[lower / higher]** enthalpy than the reactants.
-- Therefore \(\Delta H_{\mathrm{rxn}}\) is **[negative / positive]**, and the system **[releases / absorbs]** heat at constant pressure.
-- On the reverse path, the two levels exchange roles and the sign of \(\Delta H_{\mathrm{rxn}}\) reverses.
+{{reaction-enthalpy-sign}}
 
 ### Explain a bond enthalpy estimate
-- Breaking the reactant bonds ==absorbs== **[energy]**. Forming the product bonds ==releases== **[energy]**.
-- More energy is **[absorbed in breaking / released in forming]**. The net reaction is **[endothermic / exothermic]**.
-- Count each changed bond using the balanced coefficients. Bonds that occur in the same quantity on both sides cancel.
+{{bond-enthalpy-direction}}
 
 ### Compare lattice energies
 - **[Salt]** has **[a larger product of ion charge magnitudes / a shorter distance between ion centers]**.

@@ -45,7 +45,6 @@ const chemistryModes = {
     ["vocabulary", "Vocabulary"],
     ["template", "Answer templates"],
     ["calculations", "Calculations"],
-    ["handwarmer-project", "Handwarmer Project"],
   ],
 };
 

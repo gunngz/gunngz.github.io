@@ -20,15 +20,9 @@ Write the balanced net ionic equation. Identify the limiting reactant using a qu
 
 2. Show quantitatively that ==magnesium is limiting== by comparing the required and available amounts of hydrochloric acid.
 
-   \[\begin{aligned}
-   n_{\mathrm{HCl,required}}&=0.0400\ \mathrm{g\ Mg}\times\frac{1\ \mathrm{mol\ Mg}}{24.31\ \mathrm{g\ Mg}}\times\frac{2\ \mathrm{mol\ HCl}}{1\ \mathrm{mol\ Mg}}\\
-   &=0.003291\ \mathrm{mol\ HCl}
-   \end{aligned}\]
+   \[n_{\mathrm{HCl,required}}=0.0400\ \mathrm{g\ Mg}\times\frac{1\ \mathrm{mol\ Mg}}{24.31\ \mathrm{g\ Mg}}\times\frac{2\ \mathrm{mol\ HCl}}{1\ \mathrm{mol\ Mg}} =0.003291\ \mathrm{mol\ HCl}\]
 
-   \[\begin{aligned}
-   n_{\mathrm{HCl,available}}&=10.0\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\times\frac{0.500\ \mathrm{mol\ HCl}}{1\ \mathrm{L}}\\
-   &=0.00500\ \mathrm{mol\ HCl}
-   \end{aligned}\]
+   \[n_{\mathrm{HCl,available}}=10.0\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\times\frac{0.500\ \mathrm{mol\ HCl}}{1\ \mathrm{L}} =0.00500\ \mathrm{mol\ HCl}\]
 
    \[0.003291\ \mathrm{mol}<0.00500\ \mathrm{mol}\]
 
@@ -51,11 +45,7 @@ Calculate the partial pressure of \(\mathrm{H_2}\) and the experimental amount, 
 
 2. Use \(n=PV/(RT)\), showing the volume conversion and the units of \(R\).
 
-   \[\begin{aligned}
-   n(\mathrm{H_2})&=41.2\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\\
-   &\quad\times\frac{0.9529\ \mathrm{atm}}{298.15\ \mathrm{K}}\times\frac{1\ \mathrm{mol\,K}}{0.08206\ \mathrm{L\,atm}}\\
-   &=1.60\times10^{-3}\ \mathrm{mol\ H_2}
-   \end{aligned}\]
+   \[n(\mathrm{H_2})=41.2\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}} \times\frac{0.9529\ \mathrm{atm}}{298.15\ \mathrm{K}}\times\frac{1\ \mathrm{mol\,K}}{0.08206\ \mathrm{L\,atm}} =1.60\times10^{-3}\ \mathrm{mol\ H_2}\]
 
 ### FRQ 5(c): ignoring water vapor · 2 points {priority}
 **Given**
@@ -82,15 +72,9 @@ A redesigned trial must collect \(40.0\ \mathrm{mL}\) of wet gas at the same tem
 
 1. Use the corrected hydrogen partial pressure to find the amount of hydrogen for \(40.0\ \mathrm{mL}\), then apply the ==1 : 1 mole ratio== and the molar mass of magnesium.
 
-   \[\begin{aligned}
-   n(\mathrm{H_2})&=40.0\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\\
-   &\quad\times\frac{0.9529\ \mathrm{atm}}{298.15\ \mathrm{K}}\times\frac{1\ \mathrm{mol\,K}}{0.08206\ \mathrm{L\,atm}}
-   \end{aligned}\]
+   \[n(\mathrm{H_2})=40.0\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}} \times\frac{0.9529\ \mathrm{atm}}{298.15\ \mathrm{K}}\times\frac{1\ \mathrm{mol\,K}}{0.08206\ \mathrm{L\,atm}}\]
 
-   \[\begin{aligned}
-   m(\mathrm{Mg})&=n(\mathrm{H_2})\times\frac{1\ \mathrm{mol\ Mg}}{1\ \mathrm{mol\ H_2}}\times\frac{24.31\ \mathrm{g\ Mg}}{1\ \mathrm{mol\ Mg}}\\
-   &=0.0379\ \mathrm{g\ Mg}
-   \end{aligned}\]
+   \[m(\mathrm{Mg})=n(\mathrm{H_2})\times\frac{1\ \mathrm{mol\ Mg}}{1\ \mathrm{mol\ H_2}}\times\frac{24.31\ \mathrm{g\ Mg}}{1\ \mathrm{mol\ Mg}} =0.0379\ \mathrm{g\ Mg}\]
 
 2. This corrected mass is ==smaller than the mass calculated without the water-vapor correction==. Water vapor supplies part of the total pressure, so less hydrogen and therefore less magnesium are needed.
 

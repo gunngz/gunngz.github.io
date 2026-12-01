@@ -67,7 +67,6 @@ const categoryOrder = {
     vocabulary: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
     template: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
     calculations: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
-    "handwarmer-project": ["Design & Evidence"],
   },
   ushist3: {
     vocabulary: ["Industrialization"],
@@ -177,7 +176,7 @@ export function renderMarkdown(source, inline = false, query = "") {
   const withContentIcons = renderContentMarkers(source);
   const protectedMath = withContentIcons.replace(/\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]/g, (formula) => {
     const token = `MATHJAXTOKEN${formulas.length}END`;
-    formulas.push({ token, formula });
+    formulas.push({ token, formula, display: formula.startsWith("\\[") });
     return token;
   });
   const withHighlights = protectedMath.replace(/==([\s\S]+?)==/g, '<mark class="key">$1</mark>');
@@ -217,7 +216,7 @@ function restoreMath(safeHtml, formulas) {
       if (match.index > cursor) fragment.append(document.createTextNode(text.slice(cursor, match.index)));
       const entry = formulas.find(({ token }) => token === match[0]);
       const span = document.createElement("span");
-      span.className = "math";
+      span.className = entry.display ? "math math--display" : "math";
       span.textContent = entry.formula;
       fragment.append(span);
       cursor = match.index + match[0].length;

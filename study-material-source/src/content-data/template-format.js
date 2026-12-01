@@ -7,7 +7,10 @@ export function templateMarkdown(config, choice, axis = "speed") {
   const sentences = !choice && config.guide ? config.guide : fillFrames(config.frames, values);
   const extras = config.extraFrames ? `\n\n${fillFrames(config.extraFrames, values).join("\n\n")}` : "";
   const equations = choice?.equations?.length ? `\n\n**Relations**\n\n${choice.equations.join("\n")}` : "";
-  return `**${config.flow}**\n\n| Step | Answer template |\n| --- | --- |\n` + config.rows.map((row, index) => `| ${row} | ${sentences[index]} |`).join("\n") + extras + equations + (config.note ? `\n\nKey idea: ${config.note}` : "");
+  const body = config.rows
+    ? `**${config.flow}**\n\n| Step | Answer template |\n| --- | --- |\n` + config.rows.map((row, index) => `| ${row} | ${sentences[index]} |`).join("\n")
+    : sentences.map(sentence => `- ${sentence}`).join("\n");
+  return body + extras + equations + (config.note ? `\n\nKey idea: ${config.note}` : "");
 }
 
 export function templateSearchText(config) {

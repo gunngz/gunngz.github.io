@@ -306,7 +306,7 @@ button { color: inherit; }
 .z-curve-controls { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 8px; }
 .z-curve-formula { margin: 8px 0; }
 .template-heading-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
-.template-heading-row h3 { flex: 0 0 auto; }
+.template-heading-row h3 { flex: 0 1 auto; }
 .template-example-buttons { display: flex; flex-wrap: wrap; gap: 3px; margin-left: auto; }
 .template-example-buttons .nav-button { font-size: .82rem; padding: 5px 8px; min-height: 34px; }
 .study-card--template-picker .question-side { padding-bottom: 10px; }
@@ -430,6 +430,8 @@ button { color: inherit; }
   font-size: .9em;
 }
 .answer-content .math { white-space: nowrap; }
+.math--display { display: block; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.math--display mjx-container[display="true"] { width: max-content; min-width: 100%; }
 mark.key {
   padding: 0 .12em;
   border-radius: 3px;

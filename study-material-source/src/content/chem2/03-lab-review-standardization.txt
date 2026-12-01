@@ -29,11 +29,7 @@ Example values only; these are not the class's reported concentration.
 
 Arrange the conversion factors to cancel ==grams of KHP==, ==moles of KHP==, and ==milliliters==, leaving ==moles of NaOH per liter==.
 
-\[\begin{aligned}
-c(\mathrm{NaOH})&=\frac{0.347\ \mathrm{g\ KHP}}{20.80\ \mathrm{mL}}\times\frac{1\ \mathrm{mol\ KHP}}{204.22\ \mathrm{g\ KHP}}\\
-&\quad\times\frac{1\ \mathrm{mol\ NaOH}}{1\ \mathrm{mol\ KHP}}\times\frac{1000\ \mathrm{mL}}{1\ \mathrm{L}}\\
-&=0.0817\ \mathrm{mol\,L^{-1}}
-\end{aligned}\]
+\[c(\mathrm{NaOH})=\frac{0.347\ \mathrm{g\ KHP}}{20.80\ \mathrm{mL}}\times\frac{1\ \mathrm{mol\ KHP}}{204.22\ \mathrm{g\ KHP}} \times\frac{1\ \mathrm{mol\ NaOH}}{1\ \mathrm{mol\ KHP}}\times\frac{1000\ \mathrm{mL}}{1\ \mathrm{L}} =0.0817\ \mathrm{mol\,L^{-1}}\]
 
 **Answer template**
 

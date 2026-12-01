@@ -48,11 +48,7 @@ Example values:
 
 Convert ==volume → moles of NaOH → moles of acid== using conversion factors.
 
-\[\begin{aligned}
-n(\mathrm{H_2X})&=16.70\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}}\\
-&\quad\times\frac{0.0820\ \mathrm{mol\ NaOH}}{1\ \mathrm{L}}\times\frac{1\ \mathrm{mol\ H_2X}}{2\ \mathrm{mol\ NaOH}}\\
-&=6.847\times10^{-4}\ \mathrm{mol\ H_2X}
-\end{aligned}\]
+\[n(\mathrm{H_2X})=16.70\ \mathrm{mL}\times\frac{1\ \mathrm{L}}{1000\ \mathrm{mL}} \times\frac{0.0820\ \mathrm{mol\ NaOH}}{1\ \mathrm{L}}\times\frac{1\ \mathrm{mol\ H_2X}}{2\ \mathrm{mol\ NaOH}} =6.847\times10^{-4}\ \mathrm{mol\ H_2X}\]
 
 \[MM_{\mathrm{acid}}=0.0850\ \mathrm{g}\times\frac{1}{6.847\times10^{-4}\ \mathrm{mol}}\approx124\ \mathrm{g\,mol^{-1}}\]
 

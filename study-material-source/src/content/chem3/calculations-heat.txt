@@ -24,15 +24,15 @@ How much heat is needed to take \(23.0\,\mathrm g\) of ice from \(-46.0\,^\circ\
 <!-- answer -->
 1. **Warm the ice to its melting point.**
 
-   \[q_1=(23.0\,\mathrm g)\left(\frac{2.06\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)(46.0\,^\circ\mathrm C)\]
+   \[q_1=(23.0\,\mathrm g)\times\left(\frac{2.06\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)(46.0\,^\circ\mathrm C)\]
 
 2. **Melt the ice.**
 
-   \[\begin{aligned}q_2&=(23.0\,\mathrm g)\left(\frac{1\,\mathrm{mol}}{18.02\,\mathrm g}\right)\\&\quad\times\left(\frac{6.01\,\mathrm{kJ}}{1\,\mathrm{mol}}\right)\left(\frac{1000\,\mathrm J}{1\,\mathrm{kJ}}\right)\end{aligned}\]
+   \[q_2=(23.0\,\mathrm g)\times\left(\frac{1\,\mathrm{mol}}{18.02\,\mathrm g}\right) \times\left(\frac{6.01\,\mathrm{kJ}}{1\,\mathrm{mol}}\right)\times\left(\frac{1000\,\mathrm J}{1\,\mathrm{kJ}}\right)\]
 
 3. **Warm the liquid water.**
 
-   \[q_3=(23.0\,\mathrm g)\left(\frac{4.184\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)(40.0\,^\circ\mathrm C)\]
+   \[q_3=(23.0\,\mathrm g)\times\left(\frac{4.184\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)(40.0\,^\circ\mathrm C)\]
 
 4. Add the three terms before rounding. The sample ==absorbs heat==.
 
@@ -44,6 +44,6 @@ At \(100.0\,^\circ\mathrm C\), \(1255\,\mathrm g\) of steam condenses to liquid 
 <!-- answer -->
 - Condensation reverses vaporization. The sample has ==negative== \(q\).
 
-\[\begin{aligned}q&=(1255\,\mathrm g)\left(\frac{1\,\mathrm{mol}}{18.016\,\mathrm g}\right)\\&\quad\times\left(\frac{-40.655\,\mathrm{kJ}}{1\,\mathrm{mol}}\right)\left(\frac{1000\,\mathrm J}{1\,\mathrm{kJ}}\right)\\&=-2.832\times10^6\,\mathrm J\end{aligned}\]
+\[q=(1255\,\mathrm g)\times\left(\frac{1\,\mathrm{mol}}{18.016\,\mathrm g}\right) \times\left(\frac{-40.655\,\mathrm{kJ}}{1\,\mathrm{mol}}\right)\times\left(\frac{1000\,\mathrm J}{1\,\mathrm{kJ}}\right) =-2.832\times10^6\,\mathrm J\]
 
 - The sample releases \(2.832\times10^6\,\mathrm J\).
