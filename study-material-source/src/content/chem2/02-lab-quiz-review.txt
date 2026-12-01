@@ -86,3 +86,13 @@ Phenolphthalein is colorless in acidic solution and pink in basic solution; its 
 **Answer template**
 
 > The equivalence point occurs when the acid and base have reacted in the ==exact stoichiometric ratio==. The endpoint occurs when the ==indicator changes color==. They may not occur at exactly the same time because the indicator changes color over a ==pH range==. The ==endpoint is not necessarily at pH 7==.
+
+### Indicator color near electrodes and conductivity {priority}
+| Observation | What it measures |
+| --- | --- |
+| Indicator color near an electrode | ==Local pH==, which depends on \([\mathrm{H^+}]\), written as \([\mathrm{H_3O^+}]\) in water |
+| A reading on a conductivity meter | The ability of ==mobile ions to carry current== through the solution |
+
+- An electrode reaction can change the local \([\mathrm{H_3O^+}]\) or \([\mathrm{OH^-}]\), so the color near one electrode can differ from the color elsewhere.
+- A solution can conduct even when the indicator shows no visible color change. For example, dissolved \(\mathrm{Na^+}\) and \(\mathrm{Cl^-}\) carry charge in a nearly neutral salt solution.
+- In the titration, use the indicator to identify the ==pH endpoint==. For a conductivity claim, identify the mobile ions and the electrical measurement.

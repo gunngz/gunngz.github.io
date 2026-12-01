@@ -1,0 +1,48 @@
+---
+unit: chem2
+kind: test-feedback
+category: Exam Corrections
+---
+
+### Check whether the piston can move {priority}
+| Clue | What to hold constant |
+| --- | --- |
+| Rigid vessel or locked piston | ==Volume== |
+| Freely movable piston with a constant load | At mechanical equilibrium, ==pressure follows the external load== and the gas volume can change. |
+
+- For a frictionless piston at equilibrium, \(P_{\mathrm{gas}}=P_{\mathrm{ext}}\). Include both atmospheric pressure and any load on the piston in \(P_{\mathrm{ext}}\).
+- If the outside pressure and piston load stay the same and the amount of ideal gas is fixed, heating raises \(V\) in proportion to the Kelvin temperature.
+
+\[\frac{V_1}{T_1}=\frac{V_2}{T_2}\]
+
+- If the load changes, check which quantities the question actually holds constant before choosing a gas law.
+
+### Memorize the strong acids and strong bases {priority}
+| Group | Formulas |
+| --- | --- |
+| Strong acids | \(\mathrm{HCl,\ HBr,\ HI}\) |
+| Strong acids with oxygen | \(\mathrm{HNO_3,\ HClO_3,\ HClO_4,\ H_2SO_4}\) |
+| Group 1 hydroxides | \(\mathrm{LiOH,\ NaOH,\ KOH,\ RbOH,\ CsOH}\) |
+| Other strong hydroxide bases | \(\mathrm{Ca(OH)_2,\ Sr(OH)_2,\ Ba(OH)_2}\) |
+
+- **Class mnemonic:** CBS PIN stands for hydrochloric, hydrobromic, sulfuric, perchloric, hydroiodic, and nitric acids. Also remember chloric acid, \(\mathrm{HClO_3}\), from the lecture practice.
+- \(\mathrm{H_2SO_4}\) is strong in its ==first ionization==. Its second ionization is partial.
+- The portion of a strong hydroxide base that dissolves dissociates into ions. **Solubility** and **extent of dissociation** describe different things.
+
+### Weak electrolyte: show intact molecules and separated ions {priority}
+1. Draw ==mostly intact solute molecules== and a few separated ions. For acetic acid, each ionized molecule gives one hydronium ion and one acetate ion.
+
+\[\begin{aligned}
+\mathrm{CH_3COOH(aq)+H_2O(l)}\\
+\mathrm{\rightleftharpoons CH_3COO^-(aq)+H_3O^+(aq)}
+\end{aligned}\]
+
+2. If directed to show ion hydration, draw the oriented water shells ==around the separated ions==. Point the oxygen end of water toward cations and the hydrogen ends toward anions.
+3. For the class diagram, leave ==intact neutral molecules without an ion hydration shell==. They are still dissolved and can interact with surrounding water.
+
+### Particle diagram: include the atmosphere {priority}
+1. Draw and label the ==gas space above the liquid== when the prompt includes an atmosphere. Sketch background air separately from the dissolved particles.
+2. Draw the gas species specified by the problem in the gas region. For gas collected over water, include ==collected gas and water vapor== in the collection space.
+3. Draw the container boundary. If a piston separates the sample from outside air, put the atmosphere on the ==outside== and keep its particles out of the sealed gas sample.
+
+![Open beaker particle diagram with nitrogen and oxygen in the atmosphere above the liquid, and dissolved sodium and chloride ions below the liquid surface.](./diagrams/chem2-atmosphere.png)

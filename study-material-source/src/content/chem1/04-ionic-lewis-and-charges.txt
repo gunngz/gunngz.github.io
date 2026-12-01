@@ -1,0 +1,32 @@
+---
+unit: chem1
+kind: template
+category: Templates
+---
+
+### Lewis symbols for ionic compounds {priority}
+Draw the Lewis representation of sodium chloride.
+
+<!-- answer -->
+\[\left[\mathrm{Na}\right]^+\qquad
+\left[\mathord{:}\overset{\cdot\cdot}{\underset{\cdot\cdot}{\mathrm{Cl}}}\mathord{:}\right]^-\]
+
+1. Draw the ==cation and anion separately== with brackets and superscript charges.
+2. Sodium has lost its valence electron. Chloride has ==four lone pairs== for a full octet.
+3. Leave a gap between the ions. A line or shared pair between the symbols represents a covalent bond.
+
+### Common transition-metal ion charges {priority}
+**Fixed charges to memorize for naming:** \(\mathrm{Zn^{2+}}\), \(\mathrm{Cd^{2+}}\), and \(\mathrm{Ag^+}\).
+
+| Metal | Common charges in introductory ionic formulas |
+| --- | --- |
+| Iron (Fe) | \(+2,\ +3\) |
+| Copper (Cu) | \(+1,\ +2\) |
+| Chromium (Cr) | \(+2,\ +3\) |
+| Manganese (Mn) | \(+2\) is common for the simple ion |
+| Cobalt (Co) | \(+2,\ +3\) |
+| Nickel (Ni) | \(+2\) is most common |
+| Mercury (Hg) | \(+1\) per Hg in \(\mathrm{Hg_2^{2+}}\), or \(+2\) in \(\mathrm{Hg^{2+}}\) |
+
+- For a variable-charge metal, read the ==Roman numeral== or solve from charge balance. In \(\mathrm{FeCl_3}\), three \(\mathrm{Cl^-}\) ions require \(\mathrm{Fe^{3+}}\), so the name is **iron(III) chloride**.
+- Higher oxidation states can occur in compounds and polyatomic ions. In \(\mathrm{MnO_4^-}\), Mn has oxidation state \(+7\).

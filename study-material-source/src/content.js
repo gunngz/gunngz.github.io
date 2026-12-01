@@ -61,7 +61,7 @@ const categoryOrder = {
     "gas-lab": ["Analysis"],
     "z-curves": ["Z Curves"],
     "maxwell-boltzmann": ["Speed Distributions"],
-    "test-feedback": ["Multiple Choice", "FRQ 1–2", "FRQ 3–4", "FRQ 5–6"],
+    "test-feedback": ["Exam Corrections", "Multiple Choice", "FRQ 1–2", "FRQ 3–4", "FRQ 5–6"],
   },
   chem3: {
     vocabulary: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],

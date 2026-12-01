@@ -7,6 +7,29 @@ category: Templates
 ### Formal charge
 | Step | What to include |
 | --- | --- |
-| Formal charge | Calculate the formal charges. |
 | Octet | Complete the octets. |
-| Negative formal charge | Place it on the more electronegative atom. |
+| Formal charge | Subtract the nonbonding electrons and half the bonding electrons from the atom’s valence electrons. |
+| Compare contributors | Favor smaller formal charges and less charge separation. When otherwise comparable, favor negative charge on the more electronegative atom. |
+
+\[\mathrm{FC}=V-N-\frac{B}{2}\]
+
+- \(V\) counts valence electrons, \(N\) counts nonbonding electrons, and \(B\) counts bonding electrons.
+
+### Formal charge example: cyanate {priority}
+The cyanate ion \(\mathrm{OCN^-}\) has ==16 valence electrons== and the atom order **O–C–N**. Draw the resonance contributors and decide which is favored.
+
+<!-- answer -->
+![Three bracketed resonance contributors of cyanate, with all lone pairs and the formal charges. The favored contributor has single-bonded negative oxygen and triple-bonded neutral nitrogen.](./diagrams/chem1-cyanate-resonance.png)
+
+| Bonds | O | C | N |
+| --- | --- | --- | --- |
+| O–C≡N | \(-1\) | \(0\) | \(0\) |
+| O=C=N | \(0\) | \(0\) | \(-1\) |
+| O≡C–N | \(+1\) | \(0\) | \(-2\) |
+
+- In the first contributor, oxygen has six nonbonding electrons and two bonding electrons.
+
+\[\mathrm{FC}(\mathrm O)=6-6-\frac22=-1\]
+
+- The first two contributors have full octets and one \(-1\) charge. **O–C≡N is favored** because it places the negative charge on ==oxygen, the more electronegative atom==.
+- The third is least favored because it has greater charge separation.
