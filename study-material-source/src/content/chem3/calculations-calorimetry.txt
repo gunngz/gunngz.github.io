@@ -1,0 +1,101 @@
+---
+unit: chem3
+kind: calculations
+category: Calorimetry
+---
+
+### Set up the heat balance
+\[\Delta T=T_f-T_i\]
+
+\[\begin{aligned}q_{\mathrm{sample}}&=mc\Delta T\\q_{\mathrm{cal}}&=C_{\mathrm{cal}}\Delta T\end{aligned}\]
+
+- For hot and cold samples in an ideal calorimeter, \(q_{\mathrm{hot}}+q_{\mathrm{cold}}=0\).
+- For a process in a calibrated coffee cup, \(q_{\mathrm{process}}+q_{\mathrm{solution}}+q_{\mathrm{cal}}=0\).
+- Use the temperature change of each object. At equilibrium the objects share \(T_f\), even if their initial temperatures differ.
+
+### Find the specific heat of a metal
+A \(225\,\mathrm g\) metal sample at \(100\,^\circ\mathrm C\) warms \(100.0\,\mathrm g\) of water from \(23.2\) to \(48.1\,^\circ\mathrm C\) in an ideal calorimeter. Use \(c_{\mathrm{water}}=4.184\,\mathrm{J/(g\cdot{}^\circ C)}\).
+
+<!-- answer -->
+1. **Heat goes from metal to water.** The metal cools by \(51.9\,^\circ\mathrm C\), and the water warms by \(24.9\,^\circ\mathrm C\).
+
+   \[\begin{aligned}q_{\mathrm{water}}&=(100.0\,\mathrm g)\left(\frac{4.184\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)\\&\quad\times(24.9\,^\circ\mathrm C)\end{aligned}\]
+
+2. Use \(q_{\mathrm{metal}}=-q_{\mathrm{water}}\).
+
+   \[\begin{aligned}c_{\mathrm{metal}}&=\frac{-q_{\mathrm{water}}}{(225\,\mathrm g)(-51.9\,^\circ\mathrm C)}\\&\approx0.89\,\mathrm{J/(g\cdot{}^\circ C)}\end{aligned}\]
+
+3. The closest value in the lecture table is for **aluminum**, about \(0.90\,\mathrm{J/(g\cdot{}^\circ C)}\).
+
+### Calibrate a coffee-cup calorimeter
+Mix \(100.0\,\mathrm g\) of water at \(58.5\,^\circ\mathrm C\) with \(100.0\,\mathrm g\) already in the cup at \(22.8\,^\circ\mathrm C\). The final temperature is \(39.7\,^\circ\mathrm C\). Find \(C_{\mathrm{cal}}\).
+
+<!-- answer -->
+1. Include both water samples and the cup in the balance.
+
+   \[q_{\mathrm{hot}}+q_{\mathrm{cold}}+q_{\mathrm{cal}}=0\]
+
+2. The cup warms by \(16.9\,^\circ\mathrm C\), the same as the cold water. The hot water cools by \(18.8\,^\circ\mathrm C\).
+
+   \[\begin{aligned}q_{\mathrm{cal}}&=(100.0\,\mathrm g)(4.184\,\mathrm{J/(g\cdot{}^\circ C)})\\&\quad\times(18.8-16.9)\,^\circ\mathrm C\\&=794.96\,\mathrm J\end{aligned}\]
+
+3. Divide by the temperature rise of the cup.
+
+   \[C_{\mathrm{cal}}=\frac{794.96\,\mathrm J}{16.9\,^\circ\mathrm C}\approx47\,\mathrm{J/{}^\circ C}\]
+
+### Find molar enthalpy from a coffee-cup trial
+Mix \(100.0\,\mathrm{mL}\) each of \(0.500\,\mathrm M\) \(\mathrm{HBr}\) and \(\mathrm{KOH}\). The temperature rises from \(20.29\) to \(23.65\,^\circ\mathrm C\). Assume a combined solution mass of \(200.0\,\mathrm g\), water’s specific heat, and negligible cup heat.
+
+<!-- answer -->
+1. Find the heat gained by the ==combined solution==.
+
+   \[\begin{aligned}q_{\mathrm{soln}}&=(200.0\,\mathrm g)\left(\frac{4.184\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)\\&\quad\times(3.36\,^\circ\mathrm C)\\&=+2811.648\,\mathrm J\end{aligned}\]
+
+2. The balanced reaction is \(1{:}1\). The amount reacted is \(0.0500\,\mathrm{mol}\).
+
+   \[\begin{aligned}n&=(100.0\,\mathrm{mL})\left(\frac{1\,\mathrm L}{1000\,\mathrm{mL}}\right)\\&\quad\times\left(\frac{0.500\,\mathrm{mol}}{1\,\mathrm L}\right)\end{aligned}\]
+
+3. Reverse the sign and convert to \(\mathrm{kJ/mol}\).
+
+   \[\begin{aligned}\Delta H&=\frac{-2811.648\,\mathrm J}{0.0500\,\mathrm{mol}}\left(\frac{1\,\mathrm{kJ}}{1000\,\mathrm J}\right)\\&=-56.2\,\mathrm{kJ/mol}\end{aligned}\]
+
+### Cooling during dissolution
+A \(2.8\,\mathrm g\) sample of \(\mathrm{KCl}\) dissolves in \(75.0\,\mathrm g\) water. The temperature drops from \(31.0\) to \(21.6\,^\circ\mathrm C\). Compare the enthalpy estimates with and without \(C_{\mathrm{cal}}=25.3\,\mathrm{J/{}^\circ C}\). For both, approximate the solution heat using the water mass.
+
+<!-- answer -->
+1. The water cools by \(9.4\,^\circ\mathrm C\), so \(q_{\mathrm{water}}\approx-2949.7\,\mathrm J\). The cup loses another \(237.82\,\mathrm J\) when included.
+2. The dissolving salt absorbs the heat lost by those surroundings. Convert to heat per mole using \(M_{\mathrm{KCl}}=74.55\,\mathrm{g/mol}\).
+
+   \[\begin{aligned}\Delta H_{\mathrm{soln}}&=q_{\mathrm{dissolve}}\left(\frac{1\,\mathrm{kJ}}{1000\,\mathrm J}\right)\\&\quad\times\left(\frac{74.55\,\mathrm{g/mol}}{2.8\,\mathrm g}\right)\end{aligned}\]
+
+3. The result is about \(+79\,\mathrm{kJ/mol}\) without cup heat and \(+85\,\mathrm{kJ/mol}\) with it. Both describe an ==endothermic== process.
+
+### Bomb calorimetry for combustion
+Burn \(1.000\,\mathrm g\) of octane in a bomb calorimeter. The temperature of \(1200.\,\mathrm g\) of water rises from \(25.00\) to \(33.20\,^\circ\mathrm C\). The apparatus heat capacity **excludes the water** and is \(837\,\mathrm{J/{}^\circ C}\). Find the molar heat of combustion measured at constant volume.
+
+<!-- answer -->
+1. Add the water and apparatus heat terms.
+
+   \[\begin{aligned}q_{\mathrm{water}}&=(1200.\,\mathrm g)\left(\frac{4.184\,\mathrm J}{\mathrm g\cdot{}^\circ\mathrm C}\right)\\&\quad\times(8.20\,^\circ\mathrm C)\end{aligned}\]
+
+   \[q_{\mathrm{cal}}=\left(\frac{837\,\mathrm J}{{}^\circ\mathrm C}\right)(8.20\,^\circ\mathrm C)\]
+
+   \[q_{\mathrm{absorbed}}=48033.96\,\mathrm J\]
+
+2. Heat released by the sample is negative. Convert to \(\mathrm{kJ}\) and use the molar mass of octane.
+
+   \[\begin{aligned}\frac{q_v}{n}&=(-48033.96\,\mathrm J)\left(\frac{1\,\mathrm{kJ}}{1000\,\mathrm J}\right)\\&\quad\times\left(\frac{114.23\,\mathrm{g/mol}}{1.000\,\mathrm g}\right)\\&=-5.49\times10^3\,\mathrm{kJ/mol}\end{aligned}\]
+
+- This is the constant-volume \(\Delta U\) per mole. If a problem provides a heat capacity for the ==whole assembly including the water==, use that constant alone.
+
+### Measure the enthalpy of fusion of ice
+1. Cool the warm water and cup from \(T_i\) to \(T_f\). Assume the ice enters at \(0\,^\circ\mathrm C\) and melts completely.
+2. The ice gains heat in two steps. It melts at \(0\,^\circ\mathrm C\), then the meltwater warms to \(T_f\).
+
+   \[q_{\mathrm{melt}}+q_{\mathrm{meltwater}}=q_{\mathrm{lost}}\]
+
+   Here \(q_{\mathrm{lost}}=-q_{\mathrm{warm\ water}}-q_{\mathrm{cal}}\) is the positive amount of heat lost from the warm water and cup.
+
+3. Subtract the heat used to warm the meltwater from the heat lost by the warm water and cup. Divide the remaining heat by the ==moles of melted ice==.
+
+   \[\Delta H_{\mathrm{fus}}=\frac{q_{\mathrm{lost}}-q_{\mathrm{meltwater}}}{n_{\mathrm{ice}}}\]

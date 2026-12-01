@@ -1,0 +1,15 @@
+---
+unit: chem3
+kind: template
+category: Calorimetry
+---
+
+### Infer exothermic or endothermic from temperature
+- The surrounding solution **[warms / cools]**, so it **[gains / loses]** heat.
+- The process **[releases / absorbs]** heat because the process and surroundings have **opposite heat signs**.
+- At constant pressure, the process is **[exothermic / endothermic]** and its \(\Delta H\) is **[negative / positive]**.
+
+### Explain the effect of neglecting calorimeter heat
+- The calorimeter changes temperature along with the solution, so the heat balance includes \(q_{\mathrm{cal}}=C_{\mathrm{cal}}\Delta T\).
+- Omitting that term makes the calculated heat transfer ==too small in magnitude== when the calorimeter and solution change temperature together.
+- With the same moles reacted, the reported molar heat is also too small in magnitude.

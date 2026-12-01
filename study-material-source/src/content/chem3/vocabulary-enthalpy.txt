@@ -1,0 +1,47 @@
+---
+unit: chem3
+kind: vocabulary
+category: Enthalpy & Interactions
+---
+
+### Enthalpy and heat of reaction
+- Enthalpy is \(H=U+PV\). At constant pressure with only pressure–volume work, \(\Delta H=q_p\).
+- \(\Delta H_{\mathrm{rxn}}\) describes the reaction ==as written==. Its value scales with the coefficients and changes sign if the reaction is reversed.
+
+### Exothermic and endothermic
+- **Exothermic:** The system releases heat. Products lie below reactants on the energy diagram, so \(\Delta H_{\mathrm{rxn}}<0\).
+- **Endothermic:** The system absorbs heat. Products lie above reactants, so \(\Delta H_{\mathrm{rxn}}>0\).
+
+### Reaction energy diagram
+- The peak is the ==transition state==. Activation energy \(E_a\) is the vertical gap from the starting level to the peak.
+- The two endpoint levels give the heat of reaction, \(\Delta H_{\mathrm{rxn}}=H_{\mathrm{products}}-H_{\mathrm{reactants}}\).
+- A catalyst gives an alternate pathway with a lower activation energy. The reactant and product levels stay the same.
+
+![Energy profiles for an endothermic forward reaction and its exothermic reverse. The two profiles label the reactants, products, transition state, activation energy, and enthalpy change.](./diagrams/chem3-energy-profiles.png)
+
+### Bond enthalpy
+- Average bond enthalpy is the approximate energy required to break one mole of a particular covalent bond in the gas phase.
+- ==Breaking requires energy. Forming releases energy.==
+- \(\Delta H_{\mathrm{rxn}}\approx\sum D_{\mathrm{broken}}-\sum D_{\mathrm{formed}}\).
+
+### Lattice energy
+- The course uses the ==formation convention==: gaseous ions form one mole of ionic solid, releasing energy. The reverse process separates the solid into gaseous ions and requires energy.
+- For comparable salts, larger ion charge magnitudes or a shorter distance between ion centers give stronger Coulombic attraction and generally a larger \(\lvert\Delta H_{\mathrm{lattice}}\rvert\).
+
+\[|F|=k\frac{|q_1q_2|}{r^2}\]
+
+- \(q_1\) and \(q_2\) are the ion charges, and \(r\) is the distance between their centers. The force equation explains the trend in attraction.
+
+### Enthalpy of solution
+- \(\Delta H_{\mathrm{soln}}\) is the enthalpy change per mole of solute dissolved.
+- Separating the solute particles and making room in the solvent require energy. Forming solute–solvent attractions releases energy. The balance determines whether dissolution warms or cools the surroundings.
+
+### Standard enthalpy of formation
+- \(\Delta H_f^\circ\) is the enthalpy change for forming ==one mole== of a substance from its elements in their standard states.
+- An element in its reference standard state has \(\Delta H_f^\circ=0\). For example, \(\mathrm{O_2(g)}\) has a zero value.
+- The phase matters. \(\mathrm{H_2O(l)}\) and \(\mathrm{H_2O(g)}\) have different values.
+
+### Hess’s law
+- Enthalpy is a ==state function==. The overall enthalpy change depends on the initial and final states.
+- When equations add to give a target reaction, their adjusted \(\Delta H\) values add to give its enthalpy change.
+- A **Born–Haber cycle** uses Hess’s law to find lattice energy by comparing a direct formation reaction with a path through gaseous ions.

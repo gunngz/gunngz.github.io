@@ -1,0 +1,36 @@
+---
+unit: chem3
+kind: vocabulary
+category: Heat & Phase Changes
+---
+
+### Heat and temperature
+- **Heat** \(q\) is energy transferred because of a temperature difference. It flows from the hotter object to the cooler object.
+- **Temperature** tracks the average kinetic energy of the particles. At thermal equilibrium, the objects have the same temperature and there is no net heat transfer.
+
+### System and surroundings
+- The ==system== is the process or substance being studied. The ==surroundings== exchange heat with it.
+- \(q_{\mathrm{sys}}>0\) when the system absorbs heat. \(q_{\mathrm{sys}}<0\) when it releases heat.
+- For the system and surroundings taken together, \(q_{\mathrm{sys}}+q_{\mathrm{surr}}=0\).
+
+### Heat capacity and specific heat
+| Quantity | Meaning | Formula |
+| --- | --- | --- |
+| Heat capacity \(C\) | Heat needed to raise the entire sample by \(1\,^\circ\mathrm C\) | \(C=q/\Delta T\) |
+| Specific heat \(c\) | Heat needed to raise \(1\,\mathrm g\) by \(1\,^\circ\mathrm C\) | \(c=q/(m\Delta T)\) |
+| Molar heat capacity \(C_m\) | Heat needed to raise \(1\,\mathrm{mol}\) by \(1\,^\circ\mathrm C\) | \(C_m=q/(n\Delta T)\) |
+
+- \(C\) depends on the sample size. \(c\) and \(C_m\) are given per unit mass and per mole, respectively.
+- Use \(\Delta T=T_f-T_i\) so the sign of \(q\) follows the change in temperature.
+
+### Water heating curve
+- **Slopes:** The phase stays the same, temperature rises, and average kinetic energy increases. Use \(q=mc\Delta T\).
+- **Plateaus:** Two phases coexist. During melting and boiling at constant pressure, temperature stays constant while added heat increases intermolecular potential energy. Use \(q=n\Delta H\).
+- At \(1\,\mathrm{atm}\), pure water melts at \(0\,^\circ\mathrm C\) and boils at \(100\,^\circ\mathrm C\).
+
+![A water heating curve at one atmosphere. Melting is flat at zero degrees Celsius and boiling is flat at 100 degrees Celsius. Ice, liquid water, and steam warm on the three slopes.](./diagrams/chem3-heating-curve.png)
+
+### Enthalpy of fusion and vaporization
+- \(\Delta H_{\mathrm{fus}}\) is the enthalpy change per mole for melting. \(\Delta H_{\mathrm{vap}}\) is the enthalpy change per mole for vaporization.
+- Melting and vaporization absorb heat. Freezing and condensation reverse those processes and reverse the sign of \(q\).
+- Multiply by moles for a value in \(\mathrm{kJ/mol}\). Multiply by grams for a latent heat in \(\mathrm{J/g}\).

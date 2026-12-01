@@ -14,7 +14,7 @@ const isHistory = /^\/us-history(?:\/|$)/.test(window.location.pathname);
 const isUsaco = /^\/usaco(?:\/|$)/.test(window.location.pathname);
 const isCalculus = /^\/calculus-bc(?:\/|$)/.test(window.location.pathname);
 const availableUnits = isChemistry
-  ? ["chem1", "chem2"]
+  ? ["chem1", "chem2", "chem3"]
   : isHistory ? ["ushist3"] : isUsaco ? ["usaco"] : isCalculus ? ["calc-review"] : ["u1p1", "u1p2", "u2p1", "u2p2"];
 const primaryCategoryByDay = {
   u2p1: {
@@ -30,6 +30,23 @@ const primaryCategoryByDay = {
     3: "Continuous and Normal Models",
     6: "Sampling Distributions",
   },
+};
+
+const chemistryModes = {
+  chem2: [
+    ["template", "Answer templates"],
+    ["lab-review", "Titration"],
+    ["gas-lab", "Gas Lab Analysis"],
+    ["z-curves", "Z Curves"],
+    ["maxwell-boltzmann", "Maxwell–Boltzmann"],
+    ["test-feedback", "Test Feedback"],
+  ],
+  chem3: [
+    ["vocabulary", "Vocabulary"],
+    ["template", "Answer templates"],
+    ["calculations", "Calculations"],
+    ["handwarmer-project", "Handwarmer Project"],
+  ],
 };
 
 function EyeIcon({ crossed = false }) {
@@ -208,7 +225,7 @@ function App() {
 
   function selectUnit(nextUnit) {
     setUnit(nextUnit);
-    if (isChemistry) setKind("template");
+    if (isChemistry) setKind(chemistryModes[nextUnit]?.[0][0] || "template");
     else if (getPages(nextUnit, kind).length === 0) setKind("vocabulary");
     setDay("all");
     setCategory("");
@@ -258,15 +275,10 @@ function App() {
                 </button>
               ) : null}
               {isChemistry ? (
-                unit === "chem2" ? (
-                  <>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "template"} onClick={() => selectKind("template")}>Answer templates</button>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "lab-review"} onClick={() => selectKind("lab-review")}>Titration</button>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "gas-lab"} onClick={() => selectKind("gas-lab")}>Gas Lab Analysis</button>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "z-curves"} onClick={() => selectKind("z-curves")}>Z Curves</button>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "maxwell-boltzmann"} onClick={() => selectKind("maxwell-boltzmann")}>Maxwell–Boltzmann</button>
-                    <button className="nav-button mode-button" type="button" aria-pressed={kind === "test-feedback"} onClick={() => selectKind("test-feedback")}>Test Feedback</button>
-                  </>
+                chemistryModes[unit] ? (
+                  chemistryModes[unit].map(([value, label]) => (
+                    <button key={value} className="nav-button mode-button" type="button" aria-pressed={kind === value} onClick={() => selectKind(value)}>{label}</button>
+                  ))
                 ) : <span className="nav-section-label">Answer templates</span>
               ) : isHistory ? (
                 <>

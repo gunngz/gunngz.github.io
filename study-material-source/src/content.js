@@ -16,6 +16,7 @@ export const unitInfo = {
   u2p2: { title: "Unit 2 Part 2", heading: "AP Statistics — Unit 2 Part 2", order: 4 },
   chem1: { title: "Unit 1", heading: "AP Chemistry — Unit 1", order: 1 },
   chem2: { title: "Unit 2", heading: "AP Chemistry — Unit 2", order: 2 },
+  chem3: { title: "Unit 3", heading: "AP Chemistry — Unit 3: Thermochemistry", order: 3 },
   ushist3: { title: "Unit 3 · Industrialization", heading: "U.S. History — Unit 3", order: 1 },
   usaco: { title: "Patterns", heading: "USACO", order: 1 },
   "calc-review": { title: "Must Memorize", heading: "AP Calculus BC", order: 1 },
@@ -61,6 +62,12 @@ const categoryOrder = {
     "z-curves": ["Z Curves"],
     "maxwell-boltzmann": ["Speed Distributions"],
     "test-feedback": ["Multiple Choice", "FRQ 1–2", "FRQ 3–4", "FRQ 5–6"],
+  },
+  chem3: {
+    vocabulary: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
+    template: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
+    calculations: ["Heat & Phase Changes", "Enthalpy & Interactions", "Calorimetry"],
+    "handwarmer-project": ["Design & Evidence"],
   },
   ushist3: {
     vocabulary: ["Industrialization"],

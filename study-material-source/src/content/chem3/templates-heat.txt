@@ -1,0 +1,18 @@
+---
+unit: chem3
+kind: template
+category: Heat & Phase Changes
+---
+
+### Explain a heating curve segment
+| Segment | Answer template |
+| --- | --- |
+| Slope | As the **[phase]** absorbs heat, its particles move faster on average. Their ==average kinetic energy increases==, so the temperature rises. |
+| Plateau | As **[phase change]** occurs at constant pressure, added heat increases ==intermolecular potential energy==. The phases coexist at a constant temperature. |
+
+- ! For cooling, reverse the direction of energy transfer. Condensation and freezing release energy as particles form stronger intermolecular attractions.
+
+### Explain heat transfer between two samples
+- Heat flows from **[hotter sample]** to **[cooler sample]** because of their temperature difference.
+- **[Hotter sample]** loses heat and cools, while **[cooler sample]** gains heat and warms.
+- Both reach the same final temperature at ==thermal equilibrium==.

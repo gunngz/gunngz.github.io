@@ -1,0 +1,19 @@
+---
+unit: chem3
+kind: vocabulary
+category: Calorimetry
+---
+
+### Calorimeter and calorimeter constant
+- A calorimeter measures heat transfer from the temperature change of a known thermal mass.
+- The ==calorimeter constant== \(C_{\mathrm{cal}}\) is the heat capacity of the apparatus or assembly specified in the problem.
+- \(q_{\mathrm{cal}}=C_{\mathrm{cal}}\Delta T\). Read which parts the constant includes before adding a separate water term.
+
+### Coffee-cup and bomb calorimeters
+| Type | Constraint | What its heat balance measures |
+| --- | --- | --- |
+| Coffee cup | Approximately constant pressure | \(q_p=\Delta H\) for the process at constant pressure, when only pressure–volume work is involved |
+| Bomb | Constant volume | \(q_v=\Delta U\) for a combustion process |
+
+- A rise in the calorimeter temperature means it gained heat and the reacting sample released heat.
+- Convert to a molar result by dividing by the moles that reacted.

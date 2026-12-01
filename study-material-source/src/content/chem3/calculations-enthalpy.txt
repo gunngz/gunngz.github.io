@@ -1,0 +1,84 @@
+---
+unit: chem3
+kind: calculations
+category: Enthalpy & Interactions
+---
+
+### Read activation energy and enthalpy from a graph
+The starting level is \(80\,\mathrm{kJ}\), the peak is \(240\,\mathrm{kJ}\), and the ending level is \(160\,\mathrm{kJ}\). Find \(\Delta H\) and \(E_a\) for both directions.
+
+<!-- answer -->
+| Direction | Heat of reaction | Activation energy |
+| --- | --- | --- |
+| Forward | \(160-80=+80\,\mathrm{kJ}\) | \(240-80=160\,\mathrm{kJ}\) |
+| Reverse | \(80-160=-80\,\mathrm{kJ}\) | \(240-160=80\,\mathrm{kJ}\) |
+
+- The forward reaction is ==endothermic==. Use the starting level for the direction being asked about.
+
+### Thermochemical stoichiometry
+The reaction \(2\mathrm{Fe(s)}+3\mathrm{Cl_2(g)}\rightarrow2\mathrm{FeCl_3(s)}\) has \(\Delta H=-800.\,\mathrm{kJ}\) as written. Find the heat change when \(18\,\mathrm g\) of \(\mathrm{Cl_2}\) reacts with excess iron.
+
+<!-- answer -->
+\[\begin{aligned}q&=(18\,\mathrm{g\ Cl_2})\left(\frac{1\,\mathrm{mol\ Cl_2}}{70.90\,\mathrm{g\ Cl_2}}\right)\\&\quad\times\left(\frac{-800.\,\mathrm{kJ}}{3\,\mathrm{mol\ Cl_2}}\right)\\&=-68\,\mathrm{kJ}\end{aligned}\]
+
+- The coefficient of chlorine is \(3\), so \(-800.\,\mathrm{kJ}\) corresponds to \(3\,\mathrm{mol\ Cl_2}\).
+- If heat is given and mass is unknown, invert the heat-to-mole factor and finish with the molar mass.
+
+### Hess’s law with reversed and scaled equations
+Find \(\Delta H\) for \(2\mathrm{CH_4}+3\mathrm{O_2}\rightarrow2\mathrm{CO}+4\mathrm{H_2O}\) using the two reactions below. Each substance has the same phase wherever it appears.
+
+1. \(\mathrm{CO}+\tfrac12\mathrm{O_2}\rightarrow\mathrm{CO_2}\), \(\Delta H=-283\,\mathrm{kJ}\).
+2. \(\mathrm{CH_4}+2\mathrm{O_2}\rightarrow\mathrm{CO_2}+2\mathrm{H_2O}\)
+
+   \(\Delta H=-890.\,\mathrm{kJ}\).
+
+<!-- answer -->
+1. **Reverse and double** the first reaction to make \(2\mathrm{CO}\). Its adjusted enthalpy is \(+566\,\mathrm{kJ}\).
+2. **Double** the second reaction to consume \(2\mathrm{CH_4}\). Its adjusted enthalpy is \(-1780\,\mathrm{kJ}\).
+3. Cancel \(2\mathrm{CO_2}\) and the \(\mathrm{O_2}\) that appears on both sides. Add the adjusted enthalpies.
+
+   \[\begin{aligned}\Delta H&=+566\,\mathrm{kJ}-1780\,\mathrm{kJ}\\&=-1214\,\mathrm{kJ}\end{aligned}\]
+
+### Standard formation enthalpies
+Find \(\Delta H^\circ_{\mathrm{rxn}}\) for complete combustion of one mole of \(\mathrm{CH_4(g)}\) to \(\mathrm{CO_2(g)}\) and \(\mathrm{H_2O(l)}\). Use the lecture values in \(\mathrm{kJ/mol}\): \(\mathrm{CH_4(g)}=-74.8\), \(\mathrm{CO_2(g)}=-393.5\), and \(\mathrm{H_2O(l)}=-285.83\).
+
+<!-- answer -->
+\[\begin{aligned}\mathrm{CH_4(g)+2O_2(g)}\\\mathrm{\longrightarrow CO_2(g)+2H_2O(l)}\end{aligned}\]
+
+1. Use ==products minus reactants==, including the balanced coefficients.
+
+   \[\Delta H^\circ_{\mathrm{rxn}}=\sum_{\mathrm{prod}}\nu\Delta H_f^\circ-\sum_{\mathrm{react}}\nu\Delta H_f^\circ\]
+
+2. \(\mathrm{O_2(g)}\) has \(\Delta H_f^\circ=0\). Use the value for ==liquid water== because that is the phase specified.
+
+   \[\begin{aligned}\Delta H^\circ_{\mathrm{rxn}}&=[-393.5+2(-285.83)]\,\mathrm{kJ}\\&\quad-[-74.8+2(0)]\,\mathrm{kJ}\\&=-890.4\,\mathrm{kJ}\end{aligned}\]
+
+- To solve for an unknown \(\Delta H_f^\circ\), place it in the appropriate sum, multiply it by its coefficient, and isolate it.
+
+### Average bond enthalpies
+Estimate \(\Delta H_{\mathrm{rxn}}\) for \(\mathrm{C_2H_6(g)}+\mathrm{Cl_2(g)}\rightarrow\mathrm{C_2H_5Cl(g)}+\mathrm{HCl(g)}\). Use these average bond enthalpies in \(\mathrm{kJ/mol}\): C–H \(411\), Cl–Cl \(243\), C–Cl \(327\), and H–Cl \(431\).
+
+<!-- answer -->
+1. One C–H bond and one Cl–Cl bond break. One C–Cl bond and one H–Cl bond form.
+2. Use ==bonds broken minus bonds formed==.
+
+   \[\begin{aligned}\Delta H_{\mathrm{rxn}}&\approx(411+243)\,\mathrm{kJ}\\&\quad-(327+431)\,\mathrm{kJ}\\&=-104\,\mathrm{kJ}\end{aligned}\]
+
+- The balanced reaction describes one mole of reaction. The result is an estimate because the listed bond enthalpies are averages.
+
+### Born–Haber cycle for magnesium oxide
+For one mole of \(\mathrm{MgO(s)}\), the standard formation enthalpy is \(-602\,\mathrm{kJ/mol}\). The gas-ion path uses \(+148\) for Mg sublimation, \(+2189\) for the two Mg ionizations, \(+249\) for oxygen atomization, and \(+657\) for adding two electrons to oxygen. All values are in \(\mathrm{kJ}\) per mole of \(\mathrm{MgO}\) formed. Find the lattice formation enthalpy.
+
+<!-- answer -->
+1. The gas-ion path and direct formation have ==the same endpoints==. Bond dissociation uses \(\tfrac12\mathrm{O_2}\) because one mole of \(\mathrm{MgO}\) needs one mole of oxygen atoms.
+2. Add the gas-ion steps and the lattice step to match the formation enthalpy.
+
+   \[\Delta H_f^\circ=\Delta H_{\mathrm{gas\ ions}}+\Delta H_{\mathrm{lattice}}\]
+
+3. Solve for the lattice term.
+
+   \[\begin{aligned}\Delta H_{\mathrm{gas\ ions}}&=(148+2189\\&\quad+249+657)\,\mathrm{kJ/mol}\\&=3243\,\mathrm{kJ/mol}\end{aligned}\]
+
+   \[\begin{aligned}\Delta H_{\mathrm{lattice}}&=(-602-3243)\,\mathrm{kJ/mol}\\&=-3845\,\mathrm{kJ/mol}\end{aligned}\]
+
+- The negative sign belongs to lattice **formation**. Separating the crystal into gaseous ions requires the same magnitude with a positive sign.
