@@ -1,0 +1,21 @@
+---
+unit: ushist4
+kind: questions
+category: Political Reforms
+---
+
+### What are the five state political reforms? {priority}
+| Reform | What voters can do |
+| --- | --- |
+| Secret ballot | Vote privately. |
+| Direct primary | Choose their party’s candidates. |
+| Recall | Remove an elected official before the term ends. |
+| Direct initiative | Propose a law and put it on the ballot. |
+| Referendum | Vote directly on a law or proposal. |
+
+- The reforms aimed to ==reduce corruption and give voters more control==.
+
+### How do city commissions and city managers differ?
+- In the ==commission== model, elected commissioners govern the city together and often oversee its departments.
+- In the ==manager== model, the elected council hires a professional administrator to run day-to-day operations.
+- Galveston made the commission model widely known. The class notes report that more than 350 cities had adopted it by 1913. Both models were local reforms meant to curb the power of political machines.

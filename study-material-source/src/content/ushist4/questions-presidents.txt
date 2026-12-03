@@ -1,0 +1,28 @@
+---
+unit: ushist4
+kind: questions
+category: Progressive Presidents
+---
+
+### Who were the three Progressive presidents? {priority}
+| President | Party and term | Reform program |
+| --- | --- | --- |
+| Theodore Roosevelt | Republican, 1901–1909 | Square Deal |
+| William Howard Taft | Republican, 1909–1913 | Continued Progressive reforms and enforced antitrust law |
+| Woodrow Wilson | Democratic, 1913–1921 | New Freedom |
+
+- All three expanded the federal government's role in addressing problems, though their policies differed.
+
+### What were the Three Cs of Roosevelt’s Square Deal? {priority}
+- **Control of corporations.** Regulate large businesses.
+- **Consumer protection.** Protect people from unsafe or deceptively labeled products.
+- **Conservation of natural resources.** Protect resources and manage their use.
+- Roosevelt wanted the federal government to act as a fair referee among businesses, workers, and consumers.
+
+### Why did Taft lose support from many Progressives?
+- Taft had promised to lower tariffs. He signed the ==Payne–Aldrich tariff in 1909==, which kept many protective duties high.
+- Progressives argued that those duties protected businesses and kept prices high for consumers. The law damaged Taft’s reputation as a reformer.
+
+### Why did Wilson win the election of 1912?
+- Republican support split between Taft, the Republican nominee, and Roosevelt, who ran for the ==Progressive Party, known as the Bull Moose Party==.
+- The split helped Democrat Woodrow Wilson win. His **New Freedom** focused on limiting corporate power, restoring competition, and reducing corruption.

@@ -1,0 +1,41 @@
+---
+unit: ushist4
+kind: questions
+category: Cumulative Review
+---
+
+### Progressive Era timeline
+| Year | Event |
+| --- | --- |
+| 1848 | Seneca Falls Convention |
+| 1870 | 15th Amendment |
+| 1890 | Sherman Antitrust Act |
+| 1901 | Theodore Roosevelt became president. |
+| 1905 | U.S. Forest Service established. |
+| 1906 | Meat Inspection Act and Pure Food and Drug Act |
+| 1909 | NAACP founded. Taft became president and signed the Payne–Aldrich tariff. |
+| 1912 | Roosevelt ran as the Bull Moose candidate. Wilson won the election. |
+| 1913 | Federal Reserve Act, Underwood Tariff Act, and the 16th and 17th Amendments |
+| 1914 | Clayton Antitrust Act |
+| 1916 | National Park Service established. |
+| 1919 | 18th Amendment ratified. |
+| 1920 | Prohibition took effect. The 19th Amendment was ratified. |
+| 1921 | Wilson left office. |
+
+### Compare political and social reforms
+| Concepts | Distinction |
+| --- | --- |
+| Social Gospel and Social Darwinism | The Social Gospel urged aid to people in need. Social Darwinism justified inequality as a result of competition. |
+| Initiative and referendum | Voters use an initiative to propose a law and a referendum to vote on a law. |
+| Direct primary and direct election | A primary selects a party’s candidate. In a direct election, voters select the official. |
+| Recall and referendum | A recall is a vote on removing an official. A referendum is a vote on a law or proposal. |
+| City commission and city manager | Commissioners govern directly. A city manager is a professional administrator hired by the council. |
+| 15th and 19th Amendments | The 15th protects voting rights against race-based denial. The 19th protects them against sex-based denial. |
+
+### Compare national reform terms
+| Concepts | Distinction |
+| --- | --- |
+| Square Deal and New Freedom | Roosevelt’s Square Deal balanced the interests of businesses, workers, and consumers. Wilson’s New Freedom promoted competition and limited corporate influence. |
+| Sherman and Clayton Acts | The Sherman Act introduced federal antitrust prohibitions. The Clayton Act added specific rules and protections for legitimate union activities. |
+| Preservation and conservation | Preservation protects land from development. Conservation manages resources for responsible use. |
+| Temperance and Prohibition | Temperance was a movement to reduce or stop drinking. Prohibition was a legal ban on manufacturing, selling, and transporting alcoholic beverages. |

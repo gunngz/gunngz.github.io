@@ -1,0 +1,38 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Origins
+---
+
+### Progressivism
+- A reform movement that sought to solve social, economic, and political problems through government intervention.
+
+### Progressives
+- Reformers who used political action to address society's problems.
+
+### Government intervention
+- Government involvement in solving social or economic problems.
+
+### Social Gospel
+- A religious movement that applied Christian teachings to solving social problems.
+
+### Social Darwinism
+- The belief that competition and the survival of the fittest justified social and economic inequality.
+
+### Natural selection
+- The process by which organisms with advantageous inherited traits are more likely to survive and reproduce.
+
+### Activist
+- A person who actively works to achieve social or political change.
+
+### Radical
+- A person who supports fundamental or extreme social or political changes.
+
+### Reform
+- A change intended to improve society or a system.
+
+### Industrialization
+- The development of industries and large-scale manufacturing.
+
+### Urbanization
+- The growth of cities and urban populations.

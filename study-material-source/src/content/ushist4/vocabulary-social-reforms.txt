@@ -1,0 +1,26 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Social Reforms
+---
+
+### Child labor
+- The employment of children, often under dangerous or exploitative conditions.
+
+### Workers' compensation
+- Benefits provided to workers who are injured on the job.
+
+### Americanization
+- The process of encouraging people, especially immigrants, to adopt American language, culture, and customs.
+
+### Legislation
+- Laws or the process of making laws.
+
+### Urban poor
+- People living in poverty in cities.
+
+### Juvenile justice
+- The legal system dealing with young offenders.
+
+### Industrial working conditions
+- The conditions under which people work in industrial workplaces.

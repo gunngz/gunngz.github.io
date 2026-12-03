@@ -1,0 +1,38 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Political Reforms
+---
+
+### Political machine
+- A political organization that maintains power through patronage, favors, and sometimes corruption.
+
+### City commission
+- A form of local government in which elected commissioners collectively govern a city.
+
+### City manager
+- A professional administrator hired by an elected city council to manage the city.
+
+### Secret ballot {priority}
+- A voting system in which voters' choices are kept private.
+
+### Direct primary {priority}
+- An election in which voters choose their party's candidates for public office.
+
+### Recall {priority}
+- A process allowing voters to remove an elected official before their term expires.
+
+### Direct initiative {priority}
+- A process allowing citizens to propose laws and place them on the ballot.
+
+### Referendum {priority}
+- A process allowing citizens to vote directly on a proposed or existing law.
+
+### Corruption
+- The abuse of power for personal gain.
+
+### Elected official
+- A person chosen by voters to hold public office.
+
+### Incumbent
+- A person currently holding a political office.

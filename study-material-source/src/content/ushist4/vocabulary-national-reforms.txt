@@ -1,0 +1,74 @@
+---
+unit: ushist4
+kind: vocabulary
+category: National Reforms
+---
+
+### Federal Reserve Act (1913)
+- A law establishing the Federal Reserve System to stabilize the nation's banking system.
+
+### Federal Reserve System
+- The central banking system of the United States, including 12 regional Federal Reserve Banks.
+
+### Central bank
+- An institution responsible for managing a country's monetary system.
+
+### Decentralized
+- Organized so that authority is distributed rather than concentrated in one place.
+
+### Revenue
+- Money received by a government, usually through taxation.
+
+### Income tax
+- A tax imposed on income.
+
+### Graduated income tax
+- An income tax in which higher portions of income are taxed at higher rates.
+
+### Underwood Tariff Act (1913)
+- A law that lowered tariffs and introduced a graduated federal income tax.
+
+### Direct election
+- An election in which citizens vote directly for their representatives.
+
+### Popular vote
+- The vote cast by eligible citizens.
+
+### Prohibition
+- The legal ban on the manufacture, sale, and transportation of alcoholic beverages.
+
+### Temperance movement
+- A social movement advocating reduced alcohol consumption or complete abstinence.
+
+### Grassroots
+- Originating among ordinary people at the community level.
+
+### Ratification
+- The formal approval of a constitutional amendment or agreement.
+
+### Ratify
+- To formally approve an amendment or agreement.
+
+### Enact
+- To make a proposal into law.
+
+### Constitutional amendment
+- A formal change or addition to the Constitution.
+
+### Women's suffrage
+- Women's right to vote.
+
+### 15th Amendment (1870) {priority}
+- Prohibits denying the right to vote based on race, color, or previous condition of servitude.
+
+### 16th Amendment (1913) {priority}
+- Allows Congress to levy a federal income tax without apportioning it among the states.
+
+### 17th Amendment (1913) {priority}
+- Established the direct election of U.S. senators by voters.
+
+### 18th Amendment (ratified 1919) {priority}
+- Prohibited the manufacture, sale, and transportation of alcoholic beverages. Prohibition took effect in 1920.
+
+### 19th Amendment (1920) {priority}
+- Prohibits denying the right to vote on the basis of sex.

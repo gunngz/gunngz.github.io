@@ -1,0 +1,47 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Progressive Presidents
+---
+
+### Theodore Roosevelt (1901–1909)
+- A Republican president whose Square Deal aimed to balance the interests of businesses, workers, and consumers.
+
+### William Howard Taft (1909–1913)
+- A Republican president who continued antitrust enforcement. The Payne–Aldrich tariff cost him support among many Progressives.
+
+### Woodrow Wilson (1913–1921)
+- A Democratic president whose New Freedom promoted competition and pursued banking, tariff, and antitrust reform.
+
+### Square Deal {priority}
+- Roosevelt's domestic reform program aimed at providing fair treatment to businesses, workers, and consumers.
+
+### Three Cs {priority}
+- Control of corporations, consumer protection, and conservation of natural resources.
+
+### Tariff
+- A tax imposed on imported goods.
+
+### Payne-Aldrich Bill (1909)
+- A tariff law signed by Taft that maintained high protective tariffs and damaged his progressive reputation.
+
+### Third party
+- A political party outside the two major political parties.
+
+### Bull Moose Party
+- The Progressive Party through which Roosevelt ran for president in 1912.
+
+### New Freedom {priority}
+- Wilson's reform program aimed at limiting corporate influence, promoting competition, and reducing corruption.
+
+### Corporation
+- A business recognized as a separate legal entity.
+
+### Consumer
+- A person who purchases or uses goods and services.
+
+### Two-party system
+- A political system dominated by two major political parties.
+
+### Platform
+- The policies and goals supported by a political party or candidate.

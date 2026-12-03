@@ -1,0 +1,15 @@
+---
+unit: ushist4
+kind: questions
+category: Social Reforms
+---
+
+### How did Progressives improve city life and protect workers and children?
+| Problem | Reform |
+| --- | --- |
+| Poor living conditions in cities | Make city neighborhoods cleaner and more livable. |
+| Unsafe working conditions for women | Push for laws protecting women at work. |
+| Injuries on the job | Provide workers’ compensation. |
+| Child labor and limited education | Restrict child labor and build more schools. As more children attended, demand for schools grew. |
+| Immigrant children adjusting to life in the U.S. | Promote Americanization through English instruction and American customs. |
+| Unfair treatment of young offenders | Reform the juvenile justice system. |

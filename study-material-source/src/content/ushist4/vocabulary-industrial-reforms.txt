@@ -1,0 +1,71 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Industrial Reforms
+---
+
+### Trust
+- A business arrangement combining multiple companies under common control.
+
+### Monopoly
+- Exclusive or dominant control of a market by a single business.
+
+### Trustbusting
+- Government action to break up trusts that restrict competition.
+
+### Sherman Antitrust Act (1890)
+- A federal law prohibiting unreasonable restraints on trade and monopolization.
+
+### Clayton Antitrust Act (1914)
+- A law strengthening antitrust regulation and protecting legitimate labor union activities.
+
+### Antitrust
+- Laws or policies intended to prevent monopolization and protect competition.
+
+### Labor union
+- An organization of workers that represents their interests and seeks better working conditions.
+
+### Competition
+- Rivalry between businesses selling goods or services.
+
+### Prosecute
+- To bring legal proceedings against a person or organization.
+
+### Eight-hour workday
+- A standard limiting the regular working day to eight hours.
+
+### Meat Inspection Act (1906)
+- A law requiring federal inspection of meat and sanitary standards in meatpacking facilities.
+
+### Pure Food and Drug Act (1906)
+- A law prohibiting interstate commerce in adulterated or falsely labeled food and drugs.
+
+### FDA — Food and Drug Administration
+- The federal agency that regulates food, drugs, and other products to protect public health. The 1906 law was an early step in federal food and drug regulation. The 1938 law required safety evidence before new drugs could be sold.
+
+### Department of Agriculture
+- The federal department responsible for agricultural policies and related services.
+
+### Consumer protection
+- Laws and policies protecting consumers from unsafe products and unfair practices.
+
+### Preservation
+- The protection of wilderness from development and exploitation.
+
+### Conservation
+- The responsible management and limited use of natural resources.
+
+### U.S. Forest Service
+- A federal agency responsible for managing national forests.
+
+### National Wildlife Refuge System
+- A system of protected areas established to conserve wildlife and habitats.
+
+### National Park Service (NPS)
+- A federal agency responsible for protecting and managing national parks.
+
+### Wilderness
+- Natural land largely unaffected by human development.
+
+### Natural resources
+- Materials and resources found in nature that people can use.

@@ -1,0 +1,44 @@
+---
+unit: ushist4
+kind: vocabulary
+category: Social Inequality
+---
+
+### Social housekeepers
+- Women who viewed public reform work as an extension of their household responsibilities.
+
+### Suffrage
+- The right to vote.
+
+### Vocational
+- Related to training for a particular occupation or trade.
+
+### NAACP
+- The National Association for the Advancement of Colored People, founded in 1909 to fight racial discrimination and protect civil rights.
+
+### Lynching
+- The extrajudicial killing of a person by a mob, historically often motivated by racism.
+
+### Segregation
+- The separation of people based on race.
+
+### Discrimination
+- Unfair treatment of people based on characteristics such as race or sex.
+
+### Civil rights
+- Rights protecting individuals' equality and freedom.
+
+### Social inequality
+- Unequal rights, opportunities, or resources within society.
+
+### Seneca Falls Convention (1848)
+- A meeting in New York that called for women’s rights, including suffrage.
+
+### Booker T. Washington
+- An educator who advocated vocational education and economic advancement for African Americans.
+
+### Tuskegee Institute
+- A school in Alabama led by Booker T. Washington that offered vocational training.
+
+### Ida B. Wells-Barnett
+- A journalist and civil rights activist who investigated and campaigned against lynching.

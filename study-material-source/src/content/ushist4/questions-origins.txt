@@ -1,0 +1,15 @@
+---
+unit: ushist4
+kind: questions
+category: Origins
+---
+
+### Who were the Progressives, and what did they want?
+- Many Progressives were white, middle-class, and college-educated city residents. Many women took part in the movement.
+- They used ==political action and government reform== to address problems created by industrialization and urban growth.
+- Many criticized the power of large businesses while seeking reforms within the existing political and economic system.
+
+### Why did Progressives reject Social Darwinism?
+- Social Darwinists applied ideas about competition and natural selection to society to justify economic and social inequality.
+- Progressives feared that allowing wealthy groups to dominate the economy and government would weaken democracy.
+- The ==Social Gospel== offered a different response. It applied Christian teachings to problems such as poverty and urged people to help those in need.

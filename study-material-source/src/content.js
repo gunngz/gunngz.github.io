@@ -18,11 +18,13 @@ export const unitInfo = {
   chem2: { title: "Unit 2", heading: "AP Chemistry — Unit 2", order: 2 },
   chem3: { title: "Unit 3", heading: "AP Chemistry — Unit 3: Thermochemistry", order: 3 },
   ushist3: { title: "Unit 3 · Industrialization", heading: "U.S. History — Unit 3", order: 1 },
+  ushist4: { title: "Unit 4 · Progressive Era", heading: "U.S. History — Unit 4: Progressive Era", order: 2 },
   usaco: { title: "Patterns", heading: "USACO", order: 1 },
   "calc-review": { title: "Must Memorize", heading: "AP Calculus BC", order: 1 },
 };
 
 const u2p2Categories = ["Random Variables", "Binomial Distributions", "Continuous and Normal Models", "Linear Transformations", "Sampling Distributions"];
+const progressiveEraCategories = ["Origins", "Social Reforms", "Political Reforms", "Social Inequality", "Progressive Presidents", "Industrial Reforms", "National Reforms"];
 
 const categoryOrder = {
   u1p1: {
@@ -71,6 +73,10 @@ const categoryOrder = {
   ushist3: {
     vocabulary: ["Industrialization"],
     questions: ["Check for Understanding"],
+  },
+  ushist4: {
+    vocabulary: progressiveEraCategories,
+    questions: [...progressiveEraCategories, "Cumulative Review"],
   },
   usaco: {
     patterns: ["Patterns"],

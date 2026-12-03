@@ -1,0 +1,34 @@
+---
+unit: ushist4
+kind: questions
+category: Industrial Reforms
+---
+
+### How did Roosevelt and Taft differ on trustbusting? {priority}
+- Roosevelt judged trusts by how they used their power. He distinguished businesses he saw as useful from trusts he believed harmed the public or sought to eliminate competition.
+- Taft emphasized whether a trust actually restrained trade under the ==Sherman Antitrust Act==. Enforcement focused more on its effect than on the company’s motives.
+
+### How did the Clayton Act strengthen the Sherman Act?
+- The **Sherman Antitrust Act (1890)** targeted restraints of trade and monopolization.
+- The **Clayton Antitrust Act (1914)** specified more practices that could harm competition and gave legitimate union activity greater protection under antitrust law.
+
+### What did the two consumer protection laws of 1906 do?
+| Law | What it did |
+| --- | --- |
+| Meat Inspection Act | Required federal meat inspection and sanitation standards in meatpacking. |
+| Pure Food and Drug Act | Barred interstate commerce in adulterated or misbranded food and drugs. |
+
+- Both aimed to protect consumers and improve public health. The **1938 Federal Food, Drug, and Cosmetic Act** required evidence of safety before new drugs could be marketed.
+
+### How do preservation and conservation differ?
+- **Preservation** keeps natural places protected from development and exploitation. The course example is the Grove of the Patriarchs.
+- **Conservation** manages resources so people can use them responsibly over time. The course example is the work of DNRC service foresters.
+
+### What did each president do to protect natural resources?
+- **Roosevelt** supported the creation of the U.S. Forest Service in 1905.
+- **Taft** added about 2.7 million acres to the wildlife refuge system by setting aside the Aleutian Islands in 1913.
+- **Wilson** signed the law creating the National Park Service in 1916.
+
+### How did Progressive presidents address working conditions?
+- Roosevelt helped settle a coal strike and supported improvements for coal miners.
+- Later reforms under Taft and Wilson advanced the ==eight-hour workday== for some workers, including workers covered by federal rules.

@@ -1,0 +1,14 @@
+---
+unit: ushist4
+kind: questions
+category: Social Inequality
+---
+
+### What did Booker T. Washington advocate?
+- Washington promoted ==vocational education and economic advancement== for African Americans.
+- At Tuskegee Institute, students learned practical trades. Washington believed that economic progress would improve opportunity and social standing.
+
+### What did the NAACP fight for, and how?
+- The NAACP formed in 1909 to fight ==segregation, discrimination, lynching, and voting restrictions==. It used the courts and other legal advocacy to protect civil rights.
+- Ida B. Wells-Barnett used investigation and journalism to campaign against lynching. Reformers failed to secure a federal anti-lynching law during the Progressive Era.
+- The 15th Amendment barred race-based voting restrictions, but discriminatory rules and intimidation still kept many Black citizens from voting.

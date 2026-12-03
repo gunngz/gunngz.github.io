@@ -15,7 +15,7 @@ const isUsaco = /^\/usaco(?:\/|$)/.test(window.location.pathname);
 const isCalculus = /^\/calculus-bc(?:\/|$)/.test(window.location.pathname);
 const availableUnits = isChemistry
   ? ["chem1", "chem2", "chem3"]
-  : isHistory ? ["ushist3"] : isUsaco ? ["usaco"] : isCalculus ? ["calc-review"] : ["u1p1", "u1p2", "u2p1", "u2p2"];
+  : isHistory ? ["ushist3", "ushist4"] : isUsaco ? ["usaco"] : isCalculus ? ["calc-review"] : ["u1p1", "u1p2", "u2p1", "u2p2"];
 const primaryCategoryByDay = {
   u2p1: {
     1: "Two Categorical Variables",
@@ -149,7 +149,7 @@ function App() {
   const [category, setCategory] = useState("");
   const [query, setQuery] = useState("");
   const [distributionAxis, setDistributionAxis] = useState("speed");
-  const [sidebarOpen, setSidebarOpen] = useState(!isChemistry && availableUnits.length > 1);
+  const [sidebarOpen, setSidebarOpen] = useState(!isChemistry && !isHistory && availableUnits.length > 1);
   const [blurredIds, setBlurredIds] = useState(() => new Set());
   const [sidebarDismissed, setSidebarDismissed] = useState(false);
   const contentRef = useRef(null);
