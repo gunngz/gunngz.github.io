@@ -16,7 +16,10 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-padding-top: 154px; }
+html {
+  scroll-padding-top: 154px;
+  overscroll-behavior-y: none;
+}
 body {
   margin: 0;
   background: var(--page);
@@ -84,8 +87,7 @@ button { color: inherit; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgb(243 237 223 / 96%);
-  backdrop-filter: blur(10px);
+  background: var(--page);
   border-bottom: 1px solid var(--line);
 }
 .sticky-navigation-inner {
