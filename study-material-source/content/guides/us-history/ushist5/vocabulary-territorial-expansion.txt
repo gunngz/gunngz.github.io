@@ -1,0 +1,23 @@
+---
+unit: ushist5
+kind: vocabulary
+category: Territorial Expansion
+---
+
+### Expansionism
+- A policy of ==acquiring territory or extending a country's reach==. The Louisiana Purchase marked a major step in U.S. continental expansion.
+
+### Manifest Destiny {priority}
+- The belief that the United States was destined to ==expand across North America==. Supporters used it to justify land acquisition and claimed it would spread American institutions.
+
+### Lone Star Republic
+- The independent ==Republic of Texas== between its 1836 break from Mexico and its U.S. annexation in 1845. It took its nickname from the single star on its flag.
+
+### Treaty of Guadalupe Hidalgo (1848) {priority}
+- The treaty that ==ended the U.S.–Mexican War==. Mexico recognized the Rio Grande as the Texas border and ceded extensive western territory.
+
+### Mexican Cession
+- The western lands Mexico transferred to the United States in 1848 under the Treaty of Guadalupe Hidalgo. The United States agreed to pay ==$15 million==.
+
+### Imperialism
+- A policy of extending a country's power over other peoples or territories, often through ==colonial rule==. In the late 1800s, Americans debated whether the United States should acquire overseas possessions.

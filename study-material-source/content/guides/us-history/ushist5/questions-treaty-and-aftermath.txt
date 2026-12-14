@@ -1,0 +1,22 @@
+---
+unit: ushist5
+kind: questions
+category: Treaty & Aftermath
+---
+
+### What were the three main territorial terms of the 1898 Treaty of Paris? {priority}
+1. Spain relinquished sovereignty over ==Cuba==, which became formally independent after U.S. occupation ended.
+2. Spain ceded ==Puerto Rico and Guam== to the United States.
+3. Spain ceded the ==Philippines== to the United States in exchange for **$20 million**.
+
+- The **August 12 peace protocol** stopped the fighting. The **December 10 treaty** set the terms of peace. The Senate ratified the treaty in **February 1899**.
+
+### Why did the Anti-Imperialist League and Henry Cabot Lodge disagree over the treaty? {priority}
+| Position | Main argument |
+| --- | --- |
+| Anti-Imperialist League | Colonial rule over people without their consent violated freedom and self-government. |
+| Senator Henry Cabot Lodge and other supporters | Overseas possessions would increase U.S. power and help it compete with other world powers. |
+
+### How did the Platt Amendment limit Cuban independence after 1902? {priority}
+- The **Teller Amendment** promised Cuban self-government. Before U.S. troops withdrew in **1902**, the **Platt Amendment** gave the United States the right to ==intervene in Cuba and lease land for naval bases==.
+- The United States kept its naval base at **Guantánamo Bay** even after the intervention provisions were repealed in 1934. American firms also gained substantial control over Cuban land and industry. The reading reports that they owned about ==60% of rural land by 1913==.

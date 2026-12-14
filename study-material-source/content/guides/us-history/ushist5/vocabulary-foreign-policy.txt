@@ -1,0 +1,20 @@
+---
+unit: ushist5
+kind: vocabulary
+category: Early Foreign Policy
+---
+
+### Realism
+- An approach to foreign policy that puts ==national interests, security, and power== first. A realist might support expansion if it reduces a threat or secures a strategic position.
+
+### Idealism
+- An approach to foreign policy guided by ==moral or political principles==, such as liberty and self-government. Supporters of Manifest Destiny claimed that expansion would spread American ideals.
+
+### Neutrality
+- A policy of ==refusing to take sides in a war==. Washington declared neutrality in 1793 when France and Great Britain went to war.
+
+### Unilateralism
+- Acting independently of other nations on foreign policy. Early U.S. presidents followed this approach by ==avoiding permanent alliances== while pursuing American interests.
+
+### Monroe Doctrine (1823) {priority}
+- A policy that opposed ==new European colonization and European interference== in the Western Hemisphere. It warned European powers against extending their control in the Americas.

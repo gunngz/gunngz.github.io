@@ -1,0 +1,17 @@
+---
+unit: ushist5
+kind: vocabulary
+category: Treaty & Aftermath
+---
+
+### Peace protocol (August 12, 1898)
+- A preliminary U.S.–Spanish agreement that ==stopped the fighting== and opened negotiations for a formal peace treaty.
+
+### Treaty of Paris (1898) {priority}
+- The peace treaty Spain and the United States signed on **December 10, 1898**. Spain relinquished its claim to Cuba and ceded Puerto Rico, Guam, and the Philippines to the United States. The United States agreed to pay Spain ==$20 million for the Philippines==.
+
+### Anti-Imperialist League
+- A group that opposed U.S. colonial expansion. Members argued that ruling other peoples without their consent violated ==American principles of liberty and self-government==.
+
+### Platt Amendment (1901) {priority}
+- U.S. conditions incorporated into Cuba’s constitution before American troops withdrew. They allowed the United States to ==intervene in Cuba and secure sites for naval bases==, limiting Cuban sovereignty.

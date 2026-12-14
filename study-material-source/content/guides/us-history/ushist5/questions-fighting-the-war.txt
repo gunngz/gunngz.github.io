@@ -1,0 +1,13 @@
+---
+unit: ushist5
+kind: questions
+category: Fighting the War
+---
+
+### Why did the fighting start in the Philippines, and who helped defeat Spanish forces there? {priority}
+- The United States had already planned a strike against Spain’s Pacific fleet. On ==May 1, 1898==, Commodore **George Dewey** defeated it in **Manila Bay**.
+- **Emilio Aguinaldo** led Filipino forces against Spanish troops on land. Their campaign weakened Spain’s hold around Manila, which U.S. troops captured in August.
+
+### Who fought near Santiago de Cuba, and what caused most U.S. deaths?
+- ==African American regular Army regiments== and the volunteer ==Rough Riders== fought in the campaign near Santiago.
+- The Rough Riders fought at **Kettle Hill**, part of the larger attack on the San Juan Heights. ==Disease==, including malaria and yellow fever, caused most U.S. deaths during the war.

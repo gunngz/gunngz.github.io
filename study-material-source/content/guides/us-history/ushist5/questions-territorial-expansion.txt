@@ -1,0 +1,41 @@
+---
+unit: ushist5
+kind: questions
+category: Territorial Expansion
+---
+
+### How did realism and idealism both support expansion after the Louisiana Purchase?
+- **Realists** argued that acquiring nearby territory removed foreign threats and made the country ==more secure==.
+- **Idealists** invoked ==Manifest Destiny== and claimed that expansion would spread American institutions and democratic ideals.
+
+### Which three territories did the United States gain through diplomacy from 1819 to 1867?
+| Territory | Diplomatic agreement |
+| --- | --- |
+| Florida (1819 treaty) | Spain agreed to cede Florida to the United States. |
+| Oregon (1846) | Britain and the United States agreed to divide the disputed territory, mostly along the 49th parallel. |
+| Alaska (1867) | The United States purchased Alaska from Russia. |
+
+### Why did conflict grow in Texas, and what did Texans do in early 1836?
+- As more U.S. settlers moved into Mexican Texas, disputes over Mexican authority and local autonomy intensified.
+- Texans ==declared independence== and appointed ==Sam Houston== to lead their army.
+
+### How did the Alamo and Goliad affect the Battle of San Jacinto?
+- The defeat at the **Alamo** and the execution of Texan prisoners at **Goliad** became rallying points.
+- Houston surprised Santa Anna’s forces at ==San Jacinto== in April 1836, securing a decisive victory for Texas.
+
+### Why was annexing the Lone Star Republic controversial?
+- Texas permitted slavery. Annexation raised the issue of ==expanding slavery== and threatened to shift the political balance between free and slave states.
+
+### How did Texas annexation help lead to war with Mexico, and what did the peace treaty change? {priority}
+- Mexico disputed the 1845 annexation and the Texas border. President Polk sent U.S. troops into the ==disputed area==, where fighting broke out.
+- The **Treaty of Guadalupe Hidalgo (1848)** ended the war. Mexico accepted the ==Rio Grande border== and transferred the **Mexican Cession** to the United States for ==$15 million==.
+
+### How did Commodore Perry combine diplomacy with pressure in Japan?
+- Perry arrived in **Edo Bay in 1853** with a letter from President Fillmore offering peaceful relations. His ==warships signaled the possibility of force==.
+- The opening he negotiated paved the way for the ==1858 treaty== that established broader trade with the United States.
+
+### Why did U.S. business leaders look to China and Japan?
+- They wanted ==new markets for American goods==. European powers were acquiring colonies in Africa and Asia, which encouraged some Americans to pursue greater overseas influence.
+
+### Why did some Americans favor acquiring Pacific islands?
+- Islands could serve as ==refueling and supply stations== for American ships crossing the Pacific, supporting trade and naval operations.

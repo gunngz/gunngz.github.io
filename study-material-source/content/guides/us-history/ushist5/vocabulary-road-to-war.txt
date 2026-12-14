@@ -1,0 +1,35 @@
+---
+unit: ushist5
+kind: vocabulary
+category: Cuba & the Road to War
+---
+
+### Yellow journalism {priority}
+- Sensational reporting that exaggerates events to attract readers. The rivalry between Pulitzer's *New York World* and Hearst's *New York Journal* helped amplify ==public support for intervention in Cuba==.
+
+### Mass media
+- Means of reaching a large audience. In the 1890s, newspapers and magazines were major ways Americans learned about Cuba and formed opinions about the conflict.
+
+### José Martí
+- A Cuban writer and independence leader who helped organize the ==1895 revolt against Spanish rule==. He died early in the fighting, and the rebellion continued.
+
+### Guerrilla warfare
+- Fighting through mobile attacks, ambushes, and quick withdrawals. Cuban rebels used these tactics against Spanish forces.
+
+### Reconcentration camps
+- Camps where Spanish General Valeriano Weyler confined Cuban civilians to cut off supplies and support for rebels. Crowding, hunger, and disease caused thousands of deaths.
+
+### de Lôme letter (1898)
+- A private letter in which Spain’s ambassador criticized President McKinley. Its publication in Hearst’s *New York Journal* heightened tensions with Spain.
+
+### USS Maine {priority}
+- A U.S. battleship sent to Havana to protect American citizens and property. Its ==February 15, 1898 explosion== led to calls for war. Newspapers blamed Spain before the cause and responsibility were established.
+
+### Armistice
+- An agreement to ==stop fighting== while a settlement is pursued. McKinley urged Spain to agree to one in Cuba before seeking congressional authorization for intervention.
+
+### Resolution
+- A formal decision or statement of policy. In April 1898, Congress recognized Cuban independence and authorized the use of force through a joint resolution.
+
+### Teller Amendment (1898) {priority}
+- A provision in the U.S. war resolution that ==ruled out annexing Cuba== and pledged to leave control of the island to the Cuban people once peace was restored.

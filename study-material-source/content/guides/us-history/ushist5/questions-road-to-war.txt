@@ -1,0 +1,43 @@
+---
+unit: ushist5
+kind: questions
+category: Cuba & the Road to War
+---
+
+### How did Pulitzer and Hearst shape American opinion about Cuba?
+- Their newspapers competed for readers by sensationalizing Spanish repression and the Cuban rebellion. That coverage increased ==sympathy for Cuban independence== and support for U.S. intervention.
+
+### Why did U.S. businesses care about unrest in Cuba?
+- American investors had put millions of dollars into Cuba’s ==sugar plantations==. Fighting threatened their property, profits, and trade.
+
+### What did Cuban rebels demand in 1868, and how did Spain respond?
+- The rebels wanted ==independence, a republic, and an end to slavery==.
+- Spain eventually defeated the revolt and granted limited political representation. Slavery in Cuba ended in ==1886==.
+
+### Who helped lead the 1895 Cuban revolt, and how did rebels fight?
+- ==José Martí== helped organize Cuba’s renewed struggle for independence. The rebels used ==guerrilla warfare==, striking Spanish forces by surprise and retreating into the countryside.
+
+### Why did Weyler set up reconcentration camps, and what happened to the civilians confined there?
+- Weyler removed civilians from rural areas to ==cut off rebel support==. Overcrowding, inadequate food, and poor sanitation led to thousands of deaths from ==disease and starvation==.
+
+### Why did the de Lôme letter worsen relations with Spain?
+- In February 1898, Hearst’s newspaper published the Spanish ambassador’s dismissal of McKinley as weak. Americans took the insult personally, and ==anti-Spanish sentiment grew==.
+
+### Why was the USS Maine sent to Havana, and how did newspapers report its explosion? {priority}
+- McKinley sent the ship to ==protect U.S. citizens and property== after unrest in Havana.
+- When it exploded on **February 15, 1898**, sensational newspapers ==blamed Spain without confirmed evidence== and encouraged demands for war.
+
+### How did the 1898 and 1976 inquiries explain the USS Maine explosion? {priority}
+| Inquiry | Conclusion |
+| --- | --- |
+| 1898 U.S. Navy inquiry | Investigators proposed an external mine and identified no responsible party. |
+| 1976 reassessment | Investigators proposed that a fire in a coal bunker set off nearby ammunition. |
+
+- ✓ Distinguish a proposed cause of the blast from evidence about who caused it.
+
+### What did McKinley ask Spain to do before the war?
+- He called for an ==armistice==, the closing of ==reconcentration camps==, and steps toward ==Cuban independence==.
+- Spain agreed to the first two requests but refused to give up control of Cuba.
+
+### What did the Teller Amendment promise Cuba? {priority}
+- Congress pledged that the United States would ==leave Cuba’s government and control to its people== after peace was restored. This limited the stated purpose of U.S. intervention.

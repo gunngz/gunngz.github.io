@@ -1,0 +1,26 @@
+---
+unit: ushist5
+kind: questions
+category: Early Foreign Policy
+---
+
+### Who leads U.S. foreign policy, and what two approaches have shaped it?
+- From Washington onward, the ==president== has taken the lead in shaping U.S. foreign policy.
+- ==Realism== prioritizes national interests and security. ==Idealism== emphasizes principles such as liberty and self-government.
+
+### Why did Washington declare neutrality in 1793?
+- ==France and Great Britain went to war== in 1793. Washington believed choosing either side could drag the young republic into a war it was ill-prepared to fight.
+
+### How did later presidents apply Washington’s advice about alliances?
+- Washington advised against permanent foreign alliances in his Farewell Address. Later presidents followed ==unilateralism== by making foreign policy decisions independently and avoiding long-term military commitments.
+
+### How did Adams, Jefferson, and Madison respond to attacks on U.S. shipping?
+- Adams and Jefferson tried to protect neutral American trade using measures short of a formal declaration of war.
+- After British attacks and interference continued, ==Madison asked Congress to declare war== in 1812.
+
+### Why was the War of 1812 significant even though its original causes remained unresolved?
+- The peace settlement left the original shipping disputes unsettled. The war nevertheless showed that the young United States could ==challenge a major power== and preserve its independence.
+
+### What were the two main principles of the Monroe Doctrine? {priority}
+- **Non-colonization** meant that European powers should establish ==no new colonies in the Americas==.
+- **Non-interference** meant that European powers should stay out of the affairs of independent nations in the ==Western Hemisphere==.

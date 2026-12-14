@@ -1,0 +1,11 @@
+---
+unit: ushist5
+kind: vocabulary
+category: Fighting the War
+---
+
+### Emilio Aguinaldo
+- A Filipino revolutionary leader who organized resistance to Spain. His forces pressured Spanish troops around Manila while the United States fought the Spanish fleet and prepared to take the city.
+
+### Rough Riders
+- The First U.S. Volunteer Cavalry, organized by Leonard Wood and Theodore Roosevelt. The regiment fought at ==Kettle Hill== during the campaign near Santiago de Cuba.
