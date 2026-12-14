@@ -32,21 +32,13 @@ export async function loadGuide(pathname) {
     parseGuide(path, await load(), { templates, diagrams })
   ));
   const cards = lessons.flat();
-  const makeMode = (id, unitId, categories) => ({
-    id,
-    label: catalog.modeLabels[id],
-    pages: groupPages(cards.filter((card) => card.unit === unitId && card.kind === id), categories),
-  });
-  const sharedModes = Object.entries(subject.sharedModes ?? {}).map(([id, { unit, categories }]) => ({
-    ...makeMode(id, unit, categories),
-    ignoreDayFilter: true,
-  }));
   const units = subject.units.map((unit) => ({
     ...unit,
-    modes: [
-      ...Object.entries(unit.modes).map(([id, categories]) => makeMode(id, unit.id, categories)),
-      ...sharedModes,
-    ],
+    modes: Object.entries(unit.modes).map(([id, categories]) => ({
+      id,
+      label: catalog.modeLabels[id],
+      pages: groupPages(cards.filter((card) => card.unit === unit.id && card.kind === id), categories),
+    })),
   }));
 
   return {

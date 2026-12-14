@@ -22,9 +22,11 @@ export default function useGuideView(guide) {
     setParams(url.searchParams);
   }
 
-  const unit = guide.units.find((item) => item.id === params.get("unit")) ?? guide.units[0];
-  const mode = unit.modes.find((item) => item.id === params.get("tab")) ?? unit.modes[0];
-  const filter = mode.ignoreDayFilter ? undefined : unit.dayFilter;
+  const tab = params.get("tab");
+  const unitId = guide.unitByLegacyTab?.[tab] ?? params.get("unit");
+  const unit = guide.units.find((item) => item.id === unitId) ?? guide.units[0];
+  const mode = unit.modes.find((item) => item.id === tab) ?? unit.modes[0];
+  const filter = unit.dayFilter;
   const days = filter?.excludedModes?.includes(mode.id) ? undefined : filter?.days;
   const requestedDay = params.get("day");
   const day = days?.includes(requestedDay) ? requestedDay : "all";

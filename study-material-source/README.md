@@ -38,7 +38,7 @@ category: Study Basics
 - ✓ **Key idea:** A short explanation.
 ```
 
-New files and categories appear automatically. Add a category to a mode's list in the catalog to set its position. A subject-wide tab can use `sharedModes` to point every unit to the same content. Edit the catalog to add units or tabs. Add `{days=1,3}` to a heading to list it under those lesson days. Add `{priority}`, `{priority=high}`, or `{priority=provisional}` after any day tag to mark a card for review.
+New files and categories appear automatically. Add a category to a mode's list in the catalog to set its position. Edit the catalog to add units or tabs. Add `{days=1,3}` to a heading to list it under those lesson days. Add `{priority}`, `{priority=high}`, or `{priority=provisional}` after any day tag to mark a card for review.
 
 Use `==important wording==` for highlights, `**[placeholders]**` for template slots, and `\( ... \)` or `\[ ... \]` for MathJax. Use Markdown tables for comparisons. Write student-facing material in English.
 

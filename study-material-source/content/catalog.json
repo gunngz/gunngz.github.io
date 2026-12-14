@@ -21,11 +21,8 @@
     "ap-statistics": {
       "navigationStyle": "statistics",
       "openSidebarOnLoad": true,
-      "sharedModes": {
-        "midterm": {
-          "unit": "midterm",
-          "categories": ["Midterm MCQ Review"]
-        }
+      "unitByLegacyTab": {
+        "midterm": "midterm"
       },
       "units": [
         {
@@ -175,6 +172,17 @@
             },
             "excludedModes": [
               "common-mistakes"
+            ]
+          }
+        },
+        {
+          "id": "midterm",
+          "title": "Midterm",
+          "heading": "AP Statistics — Midterm",
+          "hideModeControls": true,
+          "modes": {
+            "midterm": [
+              "Midterm MCQ Review"
             ]
           }
         }

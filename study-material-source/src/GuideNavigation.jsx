@@ -42,11 +42,13 @@ export default function GuideNavigation({
                 <MenuIcon open={sidebarOpen} />
               </button>
             )}
-            {unit.singleModeLabel ? <span className="nav-section-label">{mode.label}</span> : unit.modes.map((item) => (
-              <button key={item.id} className="nav-button mode-button" type="button" aria-pressed={mode.id === item.id} onClick={() => view.selectMode(item)}>
-                {item.label}
-              </button>
-            ))}
+            {!unit.hideModeControls && (
+              unit.singleModeLabel ? <span className="nav-section-label">{mode.label}</span> : unit.modes.map((item) => (
+                <button key={item.id} className="nav-button mode-button" type="button" aria-pressed={mode.id === item.id} onClick={() => view.selectMode(item)}>
+                  {item.label}
+                </button>
+              ))
+            )}
           </div>
           {days ? (
             <div className="day-nav-scroll" aria-label="Study day">
