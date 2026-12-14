@@ -8,7 +8,7 @@ from matplotlib import pyplot as plt
 from matplotlib.patches import Circle, FancyBboxPatch, Rectangle
 
 
-DEST = Path(__file__).resolve().parents[1] / "public" / "diagrams"
+DEST = Path(__file__).resolve().parents[1] / "content" / "media" / "diagrams"
 PAPER = "#fffaf1"
 INK = "#282720"
 GREEN = "#526f5c"

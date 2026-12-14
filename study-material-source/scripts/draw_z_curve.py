@@ -15,7 +15,7 @@ from matplotlib.offsetbox import AnnotationBbox, TextArea, VPacker
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-DESTINATION = ROOT / "src/diagrams/chem2-z-curves.svg"
+DESTINATION = ROOT / "content/interactive/diagrams/chem2-z-curves.svg"
 INK, QUIET, PAPER, LINE = "#302f2a", "#777368", "#fffaf1", "#e7dcc8"
 GREEN, BLUE, GOLD = "#587565", "#628b9c", "#b18a35"
 plt.rcParams.update({"svg.fonttype": "none", "svg.hashsalt": "study-three-gas-z-curves", "font.family": "DejaVu Sans", "font.size": 14, "text.color": INK, "axes.labelcolor": INK, "xtick.color": QUIET, "ytick.color": QUIET})

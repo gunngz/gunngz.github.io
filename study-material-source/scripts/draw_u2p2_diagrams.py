@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-DEST = Path(__file__).resolve().parents[1] / "public/diagrams"
+DEST = Path(__file__).resolve().parents[1] / "content/media/diagrams"
 PAPER, INK, QUIET = "#fffaf1", "#282720", "#716d62"
 LINE, GREEN, BLUE, GOLD = "#e5dac9", "#526f5c", "#628b9c", "#f1dfaa"
 SVG = "http://www.w3.org/2000/svg"

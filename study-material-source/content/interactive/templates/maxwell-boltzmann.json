@@ -1,0 +1,118 @@
+{
+  "templates": {
+    "mb-sentence-template": {
+      "frames": [
+        "At [condition], the particles have [average kinetic energy].",
+        "Therefore, [particle explanation].",
+        "As a result, the [distribution type] distribution [position], with [width] and [peak]."
+      ],
+      "rows": [
+        "1. Condition and average kinetic energy",
+        "2. Particle explanation",
+        "3. Distribution shape"
+      ],
+      "flow": "Condition → Particle explanation → Distribution shape",
+      "groupLabel": "Fill the Maxwell–Boltzmann template",
+      "hasAxis": true,
+      "note": "Temperature comparisons use the same gas; molar-mass comparisons use the same temperature. Peak comparisons assume equal particle counts or normalized curves. For normalized curves, the total areas remain equal.",
+      "choices": [
+        {
+          "id": "hot",
+          "label": "Higher temperature",
+          "axes": {
+            "speed": {
+              "condition": "a higher temperature",
+              "average kinetic energy": "greater average kinetic energy",
+              "particle explanation": "their average speed increases, and more frequent collisions allow particles to exchange more energy, resulting in greater variability in particle speeds",
+              "distribution type": "speed",
+              "position": "shifts toward higher speeds",
+              "width": "a broader spread of speeds",
+              "peak": "a lower peak"
+            },
+            "energy": {
+              "condition": "a higher temperature",
+              "average kinetic energy": "greater average translational kinetic energy",
+              "particle explanation": "a greater fraction of particles have higher energies and their kinetic energies show greater variability",
+              "distribution type": "translational kinetic-energy",
+              "position": "shifts toward higher energies",
+              "width": "a broader spread of energies",
+              "peak": "a lower peak"
+            }
+          }
+        },
+        {
+          "id": "cold",
+          "label": "Lower temperature",
+          "axes": {
+            "speed": {
+              "condition": "a lower temperature",
+              "average kinetic energy": "lower average kinetic energy",
+              "particle explanation": "their average speed decreases and their speeds show less variability",
+              "distribution type": "speed",
+              "position": "shifts toward lower speeds",
+              "width": "a narrower spread of speeds",
+              "peak": "a higher peak"
+            },
+            "energy": {
+              "condition": "a lower temperature",
+              "average kinetic energy": "lower average translational kinetic energy",
+              "particle explanation": "more particles occupy lower energies and their kinetic energies show less variability",
+              "distribution type": "translational kinetic-energy",
+              "position": "shifts toward lower energies",
+              "width": "a narrower spread of energies",
+              "peak": "a higher peak"
+            }
+          }
+        },
+        {
+          "id": "light",
+          "label": "Smaller molar mass",
+          "axes": {
+            "speed": {
+              "condition": "the same temperature",
+              "average kinetic energy": "the same average kinetic energy as the reference gas",
+              "particle explanation": "the lighter particles must move faster on average to have the same average kinetic energy",
+              "distribution type": "speed",
+              "position": "shifts toward higher speeds",
+              "width": "a broader spread of speeds",
+              "peak": "a lower peak"
+            },
+            "energy": {
+              "condition": "the same temperature",
+              "average kinetic energy": "the same average translational kinetic energy as the reference gas",
+              "particle explanation": "the lighter particles move faster on average while retaining the same normalized kinetic-energy distribution at this temperature",
+              "distribution type": "translational kinetic-energy",
+              "position": "overlaps the reference curve",
+              "width": "the same energy spread",
+              "peak": "the same peak height"
+            }
+          }
+        },
+        {
+          "id": "heavy",
+          "label": "Larger molar mass",
+          "axes": {
+            "speed": {
+              "condition": "the same temperature",
+              "average kinetic energy": "the same average kinetic energy as the reference gas",
+              "particle explanation": "the heavier particles must move more slowly on average to have the same average kinetic energy",
+              "distribution type": "speed",
+              "position": "shifts toward lower speeds",
+              "width": "a narrower spread of speeds",
+              "peak": "a higher peak"
+            },
+            "energy": {
+              "condition": "the same temperature",
+              "average kinetic energy": "the same average translational kinetic energy as the reference gas",
+              "particle explanation": "the heavier particles move more slowly on average while retaining the same normalized kinetic-energy distribution at this temperature",
+              "distribution type": "translational kinetic-energy",
+              "position": "overlaps the reference curve",
+              "width": "the same energy spread",
+              "peak": "the same peak height"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

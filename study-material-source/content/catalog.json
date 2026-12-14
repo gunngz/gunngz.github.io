@@ -1,0 +1,340 @@
+{
+  "defaultSubject": "ap-statistics",
+  "modeLabels": {
+    "vocabulary": "Vocabulary",
+    "template": "Answer templates",
+    "calculations": "Calculations",
+    "number-format": "Proportion & Percentage",
+    "test-feedback": "Test Feedback",
+    "midterm": "Midterm",
+    "common-mistakes": "Common Mistakes",
+    "lab-review": "Titration",
+    "gas-lab": "Gas Lab Analysis",
+    "z-curves": "Z Curves",
+    "maxwell-boltzmann": "Maxwell–Boltzmann",
+    "concepts": "Concepts",
+    "formulas": "Formulas",
+    "questions": "Check for understanding",
+    "patterns": "Patterns"
+  },
+  "subjects": {
+    "ap-statistics": {
+      "navigationStyle": "statistics",
+      "openSidebarOnLoad": true,
+      "sharedModes": {
+        "midterm": {
+          "unit": "midterm",
+          "categories": ["Midterm MCQ Review"]
+        }
+      },
+      "units": [
+        {
+          "id": "u1p1",
+          "title": "Unit 1 Part 1",
+          "heading": "AP Statistics — Unit 1",
+          "modes": {
+            "vocabulary": [
+              "Study Basics",
+              "Categorical Data",
+              "Quantitative Displays",
+              "Numerical Summaries",
+              "Normal Models"
+            ],
+            "template": [
+              "Study Basics",
+              "Categorical Data",
+              "Quantitative Displays",
+              "Describing Distributions",
+              "Numerical Summaries",
+              "Z-Scores and Transformations",
+              "Normal Models"
+            ]
+          }
+        },
+        {
+          "id": "u1p2",
+          "title": "Unit 1 Part 2",
+          "heading": "AP Statistics — Unit 1",
+          "modes": {
+            "vocabulary": [
+              "Study Basics",
+              "Sampling Methods",
+              "Experimental Design",
+              "Inference and Ethics"
+            ],
+            "template": [
+              "Study Questions and Variables",
+              "Sampling and Surveys",
+              "Experimental Design",
+              "Inference and Ethics"
+            ]
+          },
+          "dayFilter": {
+            "days": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          }
+        },
+        {
+          "id": "u2p1",
+          "title": "Unit 2 Part 1",
+          "heading": "AP Statistics — Unit 2",
+          "modes": {
+            "vocabulary": [
+              "Two Categorical Variables",
+              "Simulation",
+              "Probability Basics",
+              "Conditional Probability",
+              "Diagnostic Testing"
+            ],
+            "template": [
+              "Two Categorical Variables",
+              "Simulation",
+              "Probability Basics",
+              "Conditional Probability",
+              "Diagnostic Testing"
+            ],
+            "calculations": [
+              "Calculations"
+            ],
+            "number-format": [
+              "Proportion & Percentage"
+            ],
+            "test-feedback": [
+              "MCQ Review"
+            ]
+          },
+          "dayFilter": {
+            "days": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "categoryByDay": {
+              "1": "Two Categorical Variables",
+              "2": "Simulation",
+              "3": "Probability Basics",
+              "4": "Conditional Probability",
+              "5": "Diagnostic Testing"
+            },
+            "excludedModes": [
+              "number-format",
+              "test-feedback"
+            ]
+          }
+        },
+        {
+          "id": "u2p2",
+          "title": "Unit 2 Part 2",
+          "heading": "AP Statistics — Unit 2 Part 2",
+          "modes": {
+            "vocabulary": [
+              "Random Variables",
+              "Binomial Distributions",
+              "Continuous and Normal Models",
+              "Linear Transformations",
+              "Sampling Distributions"
+            ],
+            "template": [
+              "Random Variables",
+              "Binomial Distributions",
+              "Continuous and Normal Models",
+              "Linear Transformations",
+              "Sampling Distributions"
+            ],
+            "calculations": [
+              "Random Variables",
+              "Binomial Distributions",
+              "Continuous and Normal Models",
+              "Linear Transformations",
+              "Sampling Distributions"
+            ],
+            "common-mistakes": [
+              "Common Mistakes"
+            ]
+          },
+          "dayFilter": {
+            "days": [
+              "1",
+              "2",
+              "3",
+              "6"
+            ],
+            "categoryByDay": {
+              "1": "Random Variables",
+              "2": "Binomial Distributions",
+              "3": "Continuous and Normal Models",
+              "6": "Sampling Distributions"
+            },
+            "excludedModes": [
+              "common-mistakes"
+            ]
+          }
+        }
+      ]
+    },
+    "ap-chemistry": {
+      "navigationStyle": "chemistry",
+      "cardStyle": "chemistry",
+      "showSectionHeading": false,
+      "bulkBlurInSearch": false,
+      "resetModeOnUnitChange": true,
+      "units": [
+        {
+          "id": "chem1",
+          "title": "Unit 1",
+          "heading": "AP Chemistry — Unit 1",
+          "modes": {
+            "template": [
+              "Templates"
+            ]
+          },
+          "singleModeLabel": true
+        },
+        {
+          "id": "chem2",
+          "title": "Unit 2",
+          "heading": "AP Chemistry — Unit 2",
+          "modes": {
+            "template": [
+              "Templates"
+            ],
+            "lab-review": [
+              "Titration Basics",
+              "NaOH Standardization",
+              "Unknown Acid",
+              "Evidence & Identity",
+              "Errors & Improvements"
+            ],
+            "gas-lab": [
+              "Analysis"
+            ],
+            "z-curves": [
+              "Z Curves"
+            ],
+            "maxwell-boltzmann": [
+              "Speed Distributions"
+            ],
+            "test-feedback": [
+              "Exam Corrections",
+              "Multiple Choice",
+              "FRQ 1–2",
+              "FRQ 3–4",
+              "FRQ 5–6"
+            ]
+          }
+        },
+        {
+          "id": "chem3",
+          "title": "Unit 3",
+          "heading": "AP Chemistry — Unit 3: Thermochemistry",
+          "modes": {
+            "vocabulary": [
+              "Heat & Phase Changes",
+              "Enthalpy & Interactions",
+              "Calorimetry"
+            ],
+            "template": [
+              "Heat & Phase Changes",
+              "Enthalpy & Interactions",
+              "Calorimetry"
+            ],
+            "calculations": [
+              "Heat & Phase Changes",
+              "Enthalpy & Interactions",
+              "Calorimetry"
+            ]
+          }
+        }
+      ]
+    },
+    "calculus-bc": {
+      "navigationStyle": "statistics",
+      "units": [
+        {
+          "id": "calc-review",
+          "title": "Must Memorize",
+          "heading": "AP Calculus BC",
+          "modes": {
+            "concepts": [
+              "Continuity & Differentiability",
+              "Derivative Signs"
+            ],
+            "formulas": [
+              "FTC & Chain Rule",
+              "Inverse Derivatives"
+            ]
+          },
+          "workedExamples": true
+        }
+      ]
+    },
+    "us-history": {
+      "units": [
+        {
+          "id": "ushist3",
+          "title": "Unit 3 · Industrialization",
+          "heading": "U.S. History — Unit 3",
+          "modes": {
+            "vocabulary": [
+              "Industrialization"
+            ],
+            "questions": [
+              "Check for Understanding"
+            ]
+          }
+        },
+        {
+          "id": "ushist4",
+          "title": "Unit 4 · Progressive Era",
+          "heading": "U.S. History — Unit 4: Progressive Era",
+          "modes": {
+            "vocabulary": [
+              "Origins",
+              "Social Reforms",
+              "Political Reforms",
+              "Social Inequality",
+              "Progressive Presidents",
+              "Industrial Reforms",
+              "National Reforms"
+            ],
+            "questions": [
+              "Origins",
+              "Social Reforms",
+              "Political Reforms",
+              "Social Inequality",
+              "Progressive Presidents",
+              "Industrial Reforms",
+              "National Reforms",
+              "Cumulative Review"
+            ]
+          }
+        }
+      ]
+    },
+    "usaco": {
+      "showSectionHeading": false,
+      "units": [
+        {
+          "id": "usaco",
+          "title": "Patterns",
+          "heading": "USACO",
+          "modes": {
+            "patterns": [
+              "Patterns"
+            ]
+          },
+          "singleModeLabel": true,
+          "cardStyle": "patterns"
+        }
+      ]
+    }
+  }
+}

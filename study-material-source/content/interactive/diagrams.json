@@ -1,0 +1,46 @@
+{
+  "z-curve-diagram": {
+    "className": "z-curve-diagram",
+    "selectionAttribute": "data-focus",
+    "groupLabel": "Highlight a curve region",
+    "choices": [
+      {
+        "id": "all",
+        "label": "All regions"
+      },
+      {
+        "id": "low-pressure",
+        "label": "Low pressure"
+      },
+      {
+        "id": "attractions",
+        "label": "Attractions dominate"
+      },
+      {
+        "id": "high-pressure",
+        "label": "Very high pressure"
+      }
+    ],
+    "formula": "\\[Z=\\frac{PV}{nRT}\\]",
+    "image": "chem2-z-curves.svg"
+  },
+  "maxwell-boltzmann-diagram": {
+    "className": "mb-diagram",
+    "selectionAttribute": "data-comparison",
+    "groupLabel": "Choose a distribution comparison",
+    "choices": [
+      {
+        "id": "temperature",
+        "label": "Same gas · different temperatures"
+      },
+      {
+        "id": "mass",
+        "label": "Same temperature · different molar masses"
+      }
+    ],
+    "imagesByAxis": {
+      "speed": "chem2-maxwell-boltzmann.svg",
+      "energy": "chem2-kinetic-energy.svg"
+    }
+  }
+}

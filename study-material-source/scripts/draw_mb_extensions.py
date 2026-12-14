@@ -84,7 +84,7 @@ def draw_energy():
     note("mass", "overlap-label", (0.5, energy_density(0.5, 1)), (0.62, 0.73), "Both gases: identical distributions", "Solid blue: larger molar mass\nDashed green: smaller molar mass\nSame average kinetic energy\nSame width and peak", INK)
     ax.text(6.6, 0.12, "Equal total areas = 1\nBoth distributions are normalized.", fontsize=13, color=QUIET, linespacing=1.5)
     fig.text(0.10, 0.045, "Read the horizontal axis: energy distributions are not speed distributions.", fontsize=12, color=QUIET)
-    save(fig, ROOT / "src/diagrams/chem2-kinetic-energy.svg", "mb-energy-svg", "Normalized Maxwell-Boltzmann translational kinetic-energy distributions", "Higher temperature broadens the energy distribution and lowers its peak. At the same temperature, different molar masses have exactly the same energy distribution, shown as overlapping solid and dashed curves.")
+    save(fig, ROOT / "content/interactive/diagrams/chem2-kinetic-energy.svg", "mb-energy-svg", "Normalized Maxwell-Boltzmann translational kinetic-energy distributions", "Higher temperature broadens the energy distribution and lowers its peak. At the same temperature, different molar masses have exactly the same energy distribution, shown as overlapping solid and dashed curves.")
     for item in artists["mass"]:
         item.set_visible(False)
     fig.savefig("/tmp/chem2-energy-temperature.png", dpi=110)
@@ -114,7 +114,7 @@ def draw_comparisons():
         ax.annotate(result, xy=(peak, speed_density(peak, scale)), xytext=(3.75, 0.90), fontsize=12.5, color=INK, va="top", linespacing=1.35, bbox={"boxstyle": "round,pad=0.6", "fc": PAPER, "ec": LINE}, arrowprops={"arrowstyle": "-|>", "color": GREEN, "lw": 1.1})
     fig.text(0.012, 0.53, "Normalized particle density", rotation=90, va="center", fontsize=13)
     fig.text(0.065, 0.025, "Dashed blue: reference. Solid green: after the change. All curves are normalized.", fontsize=12, color=QUIET)
-    save(fig, ROOT / "public/diagrams/chem2-mb-shape-comparisons.svg", "mb-shape-comparisons", "Four speed-distribution comparisons with a shared reference curve", "Heating a gas or reducing molar mass shifts the distribution to higher speeds, broadens it, and lowers its peak. Cooling or increasing molar mass shifts it to lower speeds, narrows it, and raises its peak. All four panels use the same reference and axis scales.")
+    save(fig, ROOT / "content/media/diagrams/chem2-mb-shape-comparisons.svg", "mb-shape-comparisons", "Four speed-distribution comparisons with a shared reference curve", "Heating a gas or reducing molar mass shifts the distribution to higher speeds, broadens it, and lowers its peak. Cooling or increasing molar mass shifts it to lower speeds, narrows it, and raises its peak. All four panels use the same reference and axis scales.")
     fig.savefig("/tmp/chem2-speed-comparisons.png", dpi=110)
     plt.close(fig)
 

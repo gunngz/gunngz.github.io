@@ -1,0 +1,52 @@
+---
+unit: midterm
+kind: midterm
+category: Midterm MCQ Review
+---
+
+### Q1 — Classify student IDs {priority}
+**Your answer: B**
+
+<!-- answer -->
+**Correct answer: A**
+
+- A student ID is a ==categorical variable==. Its digits identify a student, and arithmetic on ID numbers has no statistical meaning.
+
+### Q6 — Use the sample standard deviation formula {priority}
+**Your answer: B**
+
+<!-- answer -->
+**Correct answer: A**
+
+- When computing the ==sample standard deviation==, divide the sum of squared deviations by ==\(n-1\)== before taking the square root.
+
+\[s=\sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}}\]
+
+### Q13 — Check for a simple random sample {priority}
+**Your answer: A**
+
+<!-- answer -->
+**Correct answer: C**
+
+- In a ==simple random sample (SRS)== of size \(n\), ==every possible sample of size \(n\)== has the same chance of being selected.
+
+### Q25 — Read a mosaic plot {priority}
+**Your answer: C**
+
+<!-- answer -->
+**Correct answer: D**
+
+- **Width** of each column represents the group's ==marginal probability==.
+- **Height** of each segment represents the outcome's ==conditional probability== within that column.
+- **Area** of each tile represents the ==joint probability== of the group and outcome.
+
+![Mosaic plot showing how column width and segment height determine each tile's area.](./diagrams/u2p1-mosaic-plot.svg)
+
+### Q33 — Identify the false-negative rate {priority}
+**Your answer: B**
+
+<!-- answer -->
+**Correct answer: A**
+
+- The ==false-negative rate== is \(P(-\mid D)\), the chance of a negative result among people who have the disease.
+- \(P(D\mid -)\) is the chance of having the disease among people who tested negative.

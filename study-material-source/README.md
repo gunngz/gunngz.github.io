@@ -1,52 +1,64 @@
-# Study Pages: AP Statistics, AP Chemistry, Calculus BC, U.S. History, and USACO
+# Study Guide Creator
 
-This is a React/Vite study guide. The app owns the layout and interactions; study material lives in plain-text `.txt` files under `src/content/`. Vite discovers and groups those files automatically.
+A React/Vite site for AP Statistics, AP Chemistry, Calculus BC, U.S. History, and USACO. Vite loads the study materials from `content/`. React handles navigation, search, answer masking, and rendering.
 
-## Add or extend content
+```text
+content/
+  catalog.json                  Subjects, units, tabs, and category order
+  guides/<subject>/<unit>/      Lesson cards in plain-text files
+  media/diagrams/               Images used by lesson cards
+  interactive/
+    templates/                  Sentence frames, example choices, and slot values
+    diagrams.json               Interactive diagram options
+    diagrams/                   SVGs displayed by interactive cards
+src/                            Loading, parsing, and interface code
+scripts/                        Diagram generators
+```
 
-Create a `.txt` file inside `src/content/`. Use this frontmatter block, then add one `###` heading per card:
+## How a page is built
 
-    ---
-    unit: u1p1
-    kind: vocabulary
-    category: Study Basics
-    ---
+1. `main.jsx` asks `loadGuide(pathname)` for the selected subject. The production build groups each subject’s lesson files into one downloadable file.
+2. `parseGuide.js` turns lesson headings and answer blocks into cards. `content.js` orders those cards using the catalog and makes them searchable across the subject.
+3. `useGuideView.js` selects the active unit, tab, day, and category. The URL stores the selection and search query, so a shared link or a refresh opens the same view (for example, `/ap-statistics/?unit=u2p2&tab=calculations`).
+4. `StudyCard.jsx` displays the card using the Markdown renderer, template picker, or interactive diagram.
 
-    ### A term or question
-    - A separate point on each line.
-    - ✓ **Key idea:** An explanation or distinction.
+## Edit a study guide
 
-Use `unit: u1p1`, `unit: u1p2`, or `unit: u2p1` for Statistics; `unit: chem1` or `unit: chem2` for Chemistry; `unit: ushist3` for U.S. History Unit 3; and `unit: usaco` with `kind: patterns` for USACO. Statistics supports vocabulary, answer templates, and (for Unit 2 Part 1) calculations. Chemistry supports answer templates and (for Unit 2) lab review. U.S. History supports vocabulary and check-for-understanding questions. USACO contains problem-solving patterns. Add a category name. New categories are added to the horizontal navigation automatically. Unit 1 Part 2 cards may include `{days=1,3}` at the end of the heading; Unit 2 Part 1 cards may include `{days=1,3}` for its five-day filter.
+Create a `.txt` file under the relevant subject and unit in `content/guides/`. Match the unit ID and tab kind in `content/catalog.json`. Write one heading per card.
 
-Use `==important wording==` to highlight an idea, `**[placeholders]**` for fill-in fields, and `\( ... \)` / `\[ ... \]` for LaTeX math. MathJax renders formulas. Use a Markdown table for compact comparisons.
+```text
+---
+unit: u1p1
+kind: vocabulary
+category: Study Basics
+---
 
-Statistics Unit 2 has a separate **Proportion & Percentage** tab (`kind: number-format`). It reminds students to write proportions as decimals and percentages with `%`, and to draw a labeled, shaded diagram for every Normal-model problem. This tab is independent of the day filter.
-Its **Test Feedback** tab (`kind: test-feedback`) contains one English card per missed question, with the supplied review context and chosen answer before `<!-- answer -->`, followed by the correct answer and explanation. Feedback is independent of the day filter; answer masking preserves the review context. Keep the supplied question identifiers and answer letters, and distinguish review context from an original question when only a summary was provided.
-Every card in Unit 1's **Normal Models** vocabulary and answer-template pages includes its corresponding sketch. `scripts/draw_normal_models.py` generates the eight reusable SVGs from the Normal density; probabilities and percentiles use Python's `statistics.NormalDist`. Keep curves normalized, distinguish shaded area from height, and match each sketch to its card.
+### A term or question
+- One point per line.
+- ✓ **Key idea:** A short explanation.
+```
 
-Chemistry Unit 2 separates the two experiments: **Titration** uses `kind: lab-review`, and **Gas Lab Analysis** uses `kind: gas-lab`. General answer templates remain under `kind: template`.
+New files and categories appear automatically. Add a category to a mode's list in the catalog to set its position. A subject-wide tab can use `sharedModes` to point every unit to the same content. Edit the catalog to add units or tabs. Add `{days=1,3}` to a heading to list it under those lesson days. Add `{priority}`, `{priority=high}`, or `{priority=provisional}` after any day tag to mark a card for review.
 
-The separate **Z Curves** view uses `kind: z-curves` for real-gas explanations.
-Its `{{z-curve-diagram}}` card displays annotated CH4, CO2, and H2 model curves with selectable regions and a MathJax equation. The SVG is generated by `scripts/draw_z_curve.py` using Matplotlib. The `{{z-sentence-template}}` card has five header choices; `{{z-gas-applications}}` combines the three gas explanations into one card. They use one fixed sentence frame, with only bracketed slot values changing.
-The separate **Maxwell–Boltzmann** view uses `kind: maxwell-boltzmann`. Its `{{maxwell-boltzmann-diagram}}` card switches between temperature and molar-mass comparisons using the normalized curves generated by `scripts/draw_maxwell_boltzmann.py`.
-The same card also switches the horizontal axis between speed and translational kinetic energy. `scripts/draw_mb_extensions.py` generates the energy curves and four speed comparisons beside the curve-shape table.
-The `{{mb-sentence-template}}` card has four header choices and shares the selected horizontal axis with the diagram. Its fixed wording is identical across all Speed and energy examples; only slot values change. Template content lives in `src/content-data/`, formatting in `template-format.js`, and interaction in `TemplateCard.jsx`. All example values are indexed by search.
-The `{{gas-experiment-template}}` card combines the general four-part explanation with two experiment buttons, the filled English sentence, the essential causal link, and the selected relations. The `{{acid-confirmation-template}}` card switches among four identity-confirmation methods in one Method → Evidence → Limitation frame. A selected button can be clicked again to return to the generic guide or placeholders. Shared instructions live in `guide`/`extraFrames`; equations are kept with the corresponding choice.
+Use `==important wording==` for highlights, `**[placeholders]**` for template slots, and `\( ... \)` or `\[ ... \]` for MathJax. Use Markdown tables for comparisons. Write student-facing material in English.
 
-**Test Feedback** uses `kind: test-feedback` for the supplied Unit 2 exam scoring guide, translated into English. Its four category pages cover multiple-choice answers and FRQ 1–2, 3–4, and 5–6. Keep the point values, review-priority marks, and provisional FRQ 5(a) mark when updating this content.
-Each exam card includes its original question and required context, followed by `<!-- answer -->` and the matching answer/scoring points. The separator keeps the question visible when its answer is blurred. Both question and answer are searchable. Preserve the original options, quantities, assumptions, and referenced figures when updating questions.
-Wrap a question image and its caption in `<!-- figure -->` / `<!-- /figure -->` to place it beside the question on wide screens. Put `<!-- choices -->` before multiple-choice options so they sit below the question/figure row and remain visible when the answer is masked. Question figures fit within 320px height, with images kept in proportion and no forced raster upscaling. Standalone diagrams have a 560px height limit; small screens stack question and figure.
-Worked chemistry calculations carry units and species through dimensional-analysis conversion factors, including volume conversions and stoichiometric ratios. Keep each chain and its result on one display line. On narrow screens, the equation can scroll horizontally. Keep intermediate values unrounded and preserve the original scoring-point structure.
-Append `{priority}` to a card heading to show a star before its title; use `{priority=provisional}` for an unconfirmed mark. Chemistry's primary tabs stay on a horizontally scrolling rail, with search outside the rail.
+### Questions and diagrams
 
-Statistics, Chemistry, Calculus BC, U.S. History, and USACO have separate routes and content. Chemistry opens directly to its answer templates; USACO opens to its patterns; Calculus BC opens to its concepts; Statistics and U.S. History have separate content modes. The pages use warm light colors and keep each category as its own horizontal-navigation page. The centered content width preserves the side margins; on wide screens, the collapsible unit sidebar uses the left margin without shifting the cards. Individual and section-wide eye icons blur answers without removing them.
+Put a matching question before `<!-- answer -->` to keep the question visible when the answer is masked. Use `<!-- figure -->` and `<!-- /figure -->` around an image and caption to place them beside the question, and put `<!-- choices -->` before the multiple-choice options. Keep the original stem, choices, required figures, and scoring points together when available. Identify any summary as review context.
+
+Save a static illustration in `content/media/diagrams/` and reference it as `![Description](./diagrams/filename.svg)`. A comparison can use `<div class="diagram-comparison">` with those same paths in its image tags. The diagram generators write into the content directory.
+
+### Interactive cards
+
+A card body consisting of a token such as `{{z-sentence-template}}` reads the matching entry from `content/interactive/templates/` or `content/interactive/diagrams.json`. Template files contain a `templates` object keyed by token name and optional shared `defaults`. Keep the sentence frames fixed and put each choice's fill-ins in `values`. For a template that shares the Speed/Kinetic energy control, use `hasAxis: true` and put the fill-ins in `axes.speed` and `axes.energy`. Search indexes all template choices.
+
+Interactive diagram entries specify their labels, choices, and SVG filenames. Place the SVGs in `content/interactive/diagrams/`. Keep scientific sketches labeled and use MathJax for display equations. In Chemistry calculations, put dimensional-analysis conversion factors, units, and the result on one display line.
 
 ## Run locally
 
-**Calculus BC** lives at `/calculus-bc/`. Its initial material comes from the supplied two-page `AP_Calculus_AB_2003_Must_Memorize.pdf`: AB review content is kept under the BC subject without implying complete BC coverage. Use `unit: calc-review` and `kind: concepts` or `kind: formulas`. The Concepts pages cover continuity/differentiability and derivative signs; the Formulas pages cover FTC with the chain rule and inverse derivatives. Keep all content in English and render formulas with MathJax. Worked examples retain the question before `<!-- answer -->` so masking leaves the prompt visible. `scripts/draw_calculus_review.py` generates the compact illustrative graphs; they are sketches, not reproductions of an original exam figure.
-Related graph images can use a `<div class="diagram-comparison">` container, with local `<img src="./diagrams/...">` elements. These render side by side on wide screens and stack on phones.
+```sh
+npm install
+npm run dev
+```
 
-    npm install
-    npm run dev
-
-Create a production build with `npm run build`. The personal site publishes Statistics at `/ap-statistics/`, Chemistry at `/ap-chemistry/`, Calculus BC at `/calculus-bc/`, U.S. History at `/us-history/`, and USACO at `/usaco/`. To add material, add a `.txt` file here, sync the source into `study-material-source/`, and push; the Pages workflow rebuilds the guides without React-component edits for text-only additions.
+Open `/ap-statistics/`, `/ap-chemistry/`, `/calculus-bc/`, `/us-history/`, or `/usaco/` on the local server. GitHub Pages uses a relative-path build with `GITHUB_PAGES=true npm run build` and serves the same build from each subject directory.

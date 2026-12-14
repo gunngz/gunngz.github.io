@@ -1,0 +1,10 @@
+[
+  {
+    "id": "speed",
+    "label": "Speed"
+  },
+  {
+    "id": "energy",
+    "label": "Kinetic energy (Eₖ)"
+  }
+]

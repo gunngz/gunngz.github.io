@@ -16,7 +16,7 @@ from matplotlib.offsetbox import AnnotationBbox, TextArea, VPacker
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-DESTINATION = ROOT / "src/diagrams/chem2-maxwell-boltzmann.svg"
+DESTINATION = ROOT / "content/interactive/diagrams/chem2-maxwell-boltzmann.svg"
 INK, QUIET, PAPER, LINE = "#302f2a", "#777368", "#fffaf1", "#e7dcc8"
 BLUE, GREEN = "#628b9c", "#587565"
 
