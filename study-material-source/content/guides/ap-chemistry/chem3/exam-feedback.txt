@@ -1,0 +1,33 @@
+---
+unit: chem3
+kind: test-feedback
+category: Exam Corrections
+---
+
+### Draw energy-transfer arrows before and after heating {priority}
+- **Before heating:** Draw ==no energy-transfer arrows== if the setup is at thermal equilibrium. There is no net heat transfer.
+- **Once heated:** Show energy entering from the heater while it is on. From the hot setup, draw ==outward energy arrows in all exposed directions== toward cooler surroundings, including above and to the sides.
+
+### Check significant figures {priority}
+- For ==addition and subtraction==, use the least precise decimal place. Apply this rule when finding \(\Delta T=T_f-T_i\).
+- For ==multiplication and division==, use the fewest significant figures among the measured inputs. Exact counts and defined conversion factors do not limit precision.
+- Keep guard digits during the calculation and ==round the reported result once==. For instance, \(25.42\,{}^\circ\mathrm C-22.1\,{}^\circ\mathrm C\) gives a reported temperature change of \(3.3\,{}^\circ\mathrm C\).
+
+### Reduce error from neglecting the can's heat capacity {priority}
+**Exam prompt (paraphrased):** Other than changing the material of the can, propose a change to the design or setup that reduces the error from neglecting the can's heat capacity, \(C_{\mathrm{cal}}\).
+
+<!-- answer -->
+- **Model answer:** Use a ==lighter, thinner-walled can made of the same material==. With less mass, the can has a smaller heat capacity and absorbs less heat for the same temperature change. Ignoring its heat causes a smaller error.
+- **Your answer:** Increase the liquid's specific heat. That can reduce the can's share of the heat absorbed by the liquid and can. The can still absorbs heat when its temperature rises, as your teacher pointed out.
+- **If the calculation can change:** Calibrate the can and include \(q_{\mathrm{cal}}=C_{\mathrm{cal}}\Delta T\) in the heat balance.
+
+### Explain why a longer boiling plateau takes more energy {priority}
+- On a ==heat-added axis==, a wider plateau directly shows more heat added during boiling. On a ==time axis==, a longer plateau shows more heat added if the samples absorb heat at the same rate.
+- **Model answer:** For equal moles, the longer boiling plateau indicates a ==larger molar enthalpy of vaporization==. More energy per mole is needed to overcome the intermolecular attractions holding the particles together in the liquid. During boiling at constant pressure, the energy increases intermolecular potential energy while the temperature stays constant.
+
+![Heating curve showing melting and boiling plateaus on a heat-added axis.](./diagrams/chem3-heating-curve.png)
+
+### Name the surroundings precisely {priority}
+- First identify the ==system==. In a combustion calorimetry setup, the system is the combustion reaction. The surroundings include the ==liquid in the can, the can itself, and the nearby air==.
+- **Model answer:** The combustion reaction transfers heat to the liquid and the metal can, raising their temperatures. Some heat may also escape to the surrounding air.
+- If the liquid itself is the system, name the components outside it that exchange heat with it, such as the can, the heat source, and the nearby air.
