@@ -14,3 +14,13 @@ category: Exam Corrections
 3. **Check the usually insoluble groups.** Carbonates \(\mathrm{CO_3^{2-}}\), phosphates \(\mathrm{PO_4^{3-}}\), chromates \(\mathrm{CrO_4^{2-}}\), and sulfides \(\mathrm{S^{2-}}\) are generally insoluble. Group 1 and ammonium salts follow Rule 1. Most metal hydroxides are also insoluble. Group 1 hydroxides dissolve, and calcium, strontium, and barium hydroxides are the classroom exceptions with varying solubilities.
 
 - ✓ **Quick check:** \(\mathrm{AgNO_3(aq)}\) follows the nitrate rule. \(\mathrm{AgCl(s)}\) follows the silver exception. Use the rule for each whole compound before assigning \((aq)\) or \((s)\).
+
+### Identify the hydrogen-bond donor and acceptor {priority}
+- **Donor:** H must be ==directly covalently bonded to N, O, or F==.
+- **Acceptor:** Another N, O, or F must have an ==available lone pair==.
+- The hydrogen bond forms ==between the H and the acceptor atom==.
+
+\[\underbrace{\mathrm{X{-}H}}_{\text{Donor}}\;\cdots\;\underbrace{\mathrm{Y}}_{\text{Acceptor}}\]
+
+- C–H does not qualify as a conventional hydrogen-bond donor in AP Chemistry.
+- **Remember:** N–H, O–H, F–H → YES. C–H → NO.
