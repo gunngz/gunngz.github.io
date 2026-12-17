@@ -263,6 +263,17 @@
               "Exam Corrections"
             ]
           }
+        },
+        {
+          "id": "midterm",
+          "title": "Midterm",
+          "heading": "AP Chemistry — Midterm",
+          "hideModeControls": true,
+          "modes": {
+            "midterm": [
+              "Exam Corrections"
+            ]
+          }
         }
       ]
     },

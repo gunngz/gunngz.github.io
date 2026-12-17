@@ -1,0 +1,16 @@
+---
+unit: midterm
+kind: midterm
+category: Exam Corrections
+---
+
+### Recall the three levels of solubility rules {priority}
+**Class mnemonic:** ==NAG SAG== stands for **N**itrate, **A**cetate, **G**roup 1, **S**ulfate, **A**mmonium, and **G**roup 17 (chloride, bromide, and iodide for this rule).
+
+1. **Check the soluble groups first.** Salts of ==Group 1 cations== or ==ammonium== \(\mathrm{NH_4^+}\), and salts of ==nitrate== \(\mathrm{NO_3^-}\) or ==acetate== \(\mathrm{C_2H_3O_2^-}\), are treated as soluble. Chlorates \(\mathrm{ClO_3^-}\) and bicarbonates \(\mathrm{HCO_3^-}\) are also generally soluble.
+2. **Check the exceptions for halides and sulfates.**
+   - **Chloride, bromide, and iodide** are usually soluble. Remember ==LMS== for the exceptions: lead(II) \(\mathrm{Pb^{2+}}\), mercury(I) \(\mathrm{Hg_2^{2+}}\), and silver \(\mathrm{Ag^+}\).
+   - **Sulfates** are usually soluble. Remember ==Ca, Sr, Ba== as the main classroom exceptions. Sulfates of \(\mathrm{Pb^{2+}}\), \(\mathrm{Ag^+}\), and \(\mathrm{Hg_2^{2+}}\) are also insoluble or sparingly soluble.
+3. **Check the usually insoluble groups.** Carbonates \(\mathrm{CO_3^{2-}}\), phosphates \(\mathrm{PO_4^{3-}}\), chromates \(\mathrm{CrO_4^{2-}}\), and sulfides \(\mathrm{S^{2-}}\) are generally insoluble. Group 1 and ammonium salts follow Rule 1. Most metal hydroxides are also insoluble. Group 1 hydroxides dissolve, and calcium, strontium, and barium hydroxides are the classroom exceptions with varying solubilities.
+
+- ✓ **Quick check:** \(\mathrm{AgNO_3(aq)}\) follows the nitrate rule. \(\mathrm{AgCl(s)}\) follows the silver exception. Use the rule for each whole compound before assigning \((aq)\) or \((s)\).
